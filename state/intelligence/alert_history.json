@@ -2140,7 +2140,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -2150,6 +2151,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-11-28",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -3077,8 +3085,18 @@
       "production_status": "unknown"
     },
     "ID:2027-03-28:kebangkitan yesus kristus": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-28",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "ID",
         "english_name": "Kebangkitan Yesus Kristus",
@@ -4831,8 +4849,18 @@
       "production_status": "unknown"
     },
     "IT:2027-03-28:pasqua": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-28",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IT",
         "english_name": "Pasqua",
@@ -5896,7 +5924,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5906,6 +5935,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-11-28",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6214,7 +6250,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6224,6 +6261,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-11-28",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7985,7 +8029,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-11-27",
-  "previous_scan_date": "2026-11-26",
+  "last_successful_scan_date": "2026-11-28",
+  "previous_scan_date": "2026-11-27",
   "schema_version": 1
 }
