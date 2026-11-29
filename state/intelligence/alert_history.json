@@ -567,8 +567,18 @@
       "production_status": "unknown"
     },
     "AU:2027-03-29:easter monday": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "AU",
         "english_name": "Easter Monday",
@@ -1385,8 +1395,18 @@
       "production_status": "unknown"
     },
     "DE:2027-03-29:ostermontag": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "DE",
         "english_name": "Ostermontag",
@@ -1479,7 +1499,8 @@
     "EG:2027-01-28:ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1488,6 +1509,13 @@
           "thresholds": [
             120,
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1961,8 +1989,18 @@
       "production_status": "unknown"
     },
     "FR:2027-03-29:lundi de pâques": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "FR",
         "english_name": "Lundi de Pâques",
@@ -3822,6 +3860,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IL:2027-11-29:סיגד": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "סיגד",
+        "event_date": "2027-11-29"
+      },
+      "first_seen": "2026-11-29",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2026-11-08:diwali (deepavali)": {
       "alerted_thresholds": [
         120,
@@ -4871,8 +4921,18 @@
       "production_status": "unknown"
     },
     "IT:2027-03-29:lunedì dell'angelo": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IT",
         "english_name": "Lunedì dell'Angelo",
@@ -6047,8 +6107,18 @@
       "production_status": "unknown"
     },
     "NG:2027-03-29:easter monday": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "NG",
         "english_name": "Easter Monday",
@@ -6447,8 +6517,18 @@
       "production_status": "unknown"
     },
     "NZ:2027-03-29:easter monday": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "NZ",
         "english_name": "Easter Monday",
@@ -7734,6 +7814,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "US:2027-11-29:cyber monday": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "US",
+        "english_name": "Cyber Monday",
+        "event_date": "2027-11-29"
+      },
+      "first_seen": "2026-11-29",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ZA:2026-11-04:local government elections": {
       "alerted_thresholds": [
         120,
@@ -7957,8 +8049,18 @@
       "production_status": "unknown"
     },
     "ZA:2027-03-29:family day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-11-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "ZA",
         "english_name": "Family Day",
@@ -8029,7 +8131,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-11-28",
-  "previous_scan_date": "2026-11-27",
+  "last_successful_scan_date": "2026-11-29",
+  "previous_scan_date": "2026-11-28",
   "schema_version": 1
 }
