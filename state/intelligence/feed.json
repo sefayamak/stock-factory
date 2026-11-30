@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-11-29T15:27:19.840972+00:00",
-  "scan_date": "2026-11-29",
+  "generated_at": "2026-11-30T18:59:57.710075+00:00",
+  "scan_date": "2026-11-30",
   "horizon": {
-    "start": "2026-11-29",
-    "end": "2027-11-29",
+    "start": "2026-11-30",
+    "end": "2027-11-30",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "46278469400",
+    "workflow_run_id": "46490305994",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-11-29",
-    "feed_generated_at": "2026-11-29T15:27:19.840972+00:00",
+    "calendar_generated_on": "2026-11-30",
+    "feed_generated_at": "2026-11-30T18:59:57.710075+00:00",
     "holidays_library": {
       "version": "0.109",
       "method": "offline rule-based computation at scan time",
@@ -651,188 +651,19 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 5,
+    "7": 8,
     "30": 49,
     "60": 85,
     "90": 109,
-    "180": 265,
+    "180": 266,
     "365": 412
   },
-  "alerts": [
-    {
-      "country": "DE",
-      "event_date": "2027-03-29",
-      "local_name": "Ostermontag",
-      "english_name": "Ostermontag",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('DE', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Berlin",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "FR",
-      "event_date": "2027-03-29",
-      "local_name": "Lundi de Pâques",
-      "english_name": "Lundi de Pâques",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('FR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Paris",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "AU",
-      "event_date": "2027-03-29",
-      "local_name": "Easter Monday",
-      "english_name": "Easter Monday",
-      "category": "religious_cultural",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('AU', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Australia/Sydney",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "ZA",
-      "event_date": "2027-03-29",
-      "local_name": "Family Day",
-      "english_name": "Family Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('ZA', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Johannesburg",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "NG",
-      "event_date": "2027-03-29",
-      "local_name": "Easter Monday",
-      "english_name": "Easter Monday",
-      "category": "religious_cultural",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('NG', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Lagos",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "EG",
-      "event_date": "2027-01-28",
-      "local_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-      "english_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('EG', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Cairo",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 60,
-      "threshold_days": 60,
-      "urgency": "urgent",
-      "thresholds_crossed": [
-        60
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "NZ",
-      "event_date": "2027-03-29",
-      "local_name": "Easter Monday",
-      "english_name": "Easter Monday",
-      "category": "religious_cultural",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('NZ', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Pacific/Auckland",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "IT",
-      "event_date": "2027-03-29",
-      "local_name": "Lunedì dell'Angelo",
-      "english_name": "Lunedì dell'Angelo",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.109) country_holidays('IT', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Rome",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": false
-    }
-  ],
+  "alerts": [],
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-11-29",
-    "previous_scan_date": "2026-11-28",
+    "last_successful_scan_date": "2026-11-30",
+    "previous_scan_date": "2026-11-29",
     "scan_gap_days": 1,
     "events_tracked": 429,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
@@ -1041,6 +872,54 @@
     },
     {
       "event": {
+        "country": "CN",
+        "event_date": "2027-02-09",
+        "local_name": "春节（补假）",
+        "english_name": "春节（补假）",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Shanghai",
+        "cultural_context": "East Asian lunar new year; red lanterns, family reunion dinner, fireworks.",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.7212,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-09",
+        "buyer_ready_date": "2027-01-19",
+        "submission_deadline": "2026-12-15",
+        "production_deadline": "2026-12-13",
+        "production_start": "2026-11-29",
+        "status": "compressed"
+      },
+      "factors": {
+        "market_size": 0.9,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 1.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.90 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=1.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.721 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
         "country": "IN",
         "event_date": "2027-01-26",
         "local_name": "Republic Day",
@@ -1133,54 +1012,6 @@
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.700 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "CN",
-        "event_date": "2027-02-09",
-        "local_name": "春节（补假）",
-        "english_name": "春节（补假）",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Shanghai",
-        "cultural_context": "East Asian lunar new year; red lanterns, family reunion dinner, fireworks.",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6859,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-02-09",
-        "buyer_ready_date": "2027-01-19",
-        "submission_deadline": "2026-12-15",
-        "production_deadline": "2026-12-13",
-        "production_start": "2026-11-29",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.9,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.90 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.686 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -1905,6 +1736,54 @@
     },
     {
       "event": {
+        "country": "KR",
+        "event_date": "2027-02-09",
+        "local_name": "설날 대체 휴일",
+        "english_name": "설날 대체 휴일",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('KR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Seoul",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6435,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-09",
+        "buyer_ready_date": "2027-01-19",
+        "submission_deadline": "2026-12-15",
+        "production_deadline": "2026-12-13",
+        "production_start": "2026-11-29",
+        "status": "compressed"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 1.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=1.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.644 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
         "country": "JP",
         "event_date": "2027-02-11",
         "local_name": "建国記念の日",
@@ -2097,32 +1976,32 @@
     },
     {
       "event": {
-        "country": "IR",
-        "event_date": "2027-01-24",
-        "local_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان (تخمینی)",
-        "english_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان (تخمینی)",
+        "country": "AR",
+        "event_date": "2027-02-09",
+        "local_name": "Martes de Carnaval",
+        "english_name": "Martes de Carnaval",
         "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('IR', 2027)",
+        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('AR', 2027)",
         "verified_at": "",
         "region": "",
-        "timezone": "Asia/Tehran",
+        "timezone": "America/Argentina/Buenos_Aires",
         "cultural_context": "",
         "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
+        "hemisphere": "S"
       },
-      "total_score": 0.6224,
+      "total_score": 0.6294,
       "demand_basis": "calendar_predicted_demand",
       "competition_basis": "no_supply_data_available",
       "schedule": {
-        "event_date": "2027-01-24",
-        "buyer_ready_date": "2027-01-03",
-        "submission_deadline": "2026-11-29",
-        "production_deadline": "2026-11-27",
-        "production_start": "2026-11-13",
+        "event_date": "2027-02-09",
+        "buyer_ready_date": "2027-01-19",
+        "submission_deadline": "2026-12-15",
+        "production_deadline": "2026-12-13",
+        "production_start": "2026-11-29",
         "status": "compressed"
       },
       "factors": {
-        "market_size": 0.2,
+        "market_size": 0.25,
         "demand_evidence": 0.6,
         "seasonal_urgency": 1.0,
         "competition_gap": 0.5,
@@ -2132,7 +2011,7 @@
         "historical_download_performance": "unavailable"
       },
       "explanation": [
-        "market_size: value=0.20 weight=0.12",
+        "market_size: value=0.25 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=1.00 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
@@ -2140,7 +2019,7 @@
         "cultural_accuracy_risk: value=0.70 weight=0.08",
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.622 (demand basis: calendar_predicted_demand)"
+        "TOTAL = 0.629 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -2935,54 +2814,6 @@
         "submission_deadline": "2027-01-04",
         "production_deadline": "2027-01-02",
         "production_start": "2026-12-19",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.608 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "KR",
-        "event_date": "2027-02-09",
-        "local_name": "설날 대체 휴일",
-        "english_name": "설날 대체 휴일",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.109) country_holidays('KR', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Seoul",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6082,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-02-09",
-        "buyer_ready_date": "2027-01-19",
-        "submission_deadline": "2026-12-15",
-        "production_deadline": "2026-12-13",
-        "production_start": "2026-11-29",
         "status": "on_time"
       },
       "factors": {
@@ -5650,7 +5481,7 @@
       ]
     }
   ],
-  "late_opportunities_total": 80,
+  "late_opportunities_total": 82,
   "creative_briefs": [
     {
       "event_country": "CN",
@@ -5855,6 +5686,58 @@
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
     {
+      "event_country": "CN",
+      "event_name": "春节（补假）",
+      "event_date": "2027-02-09",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.72/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
+      "buyer_ready_date": "2027-01-19",
+      "submission_deadline": "2026-12-15",
+      "production_start": "2026-11-29",
+      "production_deadline": "2026-12-13",
+      "schedule_status": "compressed",
+      "creative_concept": "Documentary-style photograph capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "春节（补假） themed photograph",
+      "keywords": [
+        "春节（补假）",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.7212,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "CN",
+      "event_name": "春节（补假）",
+      "event_date": "2027-02-09",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.72/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
+      "buyer_ready_date": "2027-01-19",
+      "submission_deadline": "2026-12-15",
+      "production_start": "2026-11-29",
+      "production_deadline": "2026-12-13",
+      "schedule_status": "compressed",
+      "creative_concept": "Flat/vector illustration capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "春节（补假） themed vector illustration",
+      "keywords": [
+        "春节（补假）",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.7212,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
       "event_country": "IN",
       "event_name": "Republic Day",
       "event_date": "2027-01-26",
@@ -5959,58 +5842,6 @@
       ],
       "target_platform": "adobe_and_magnific",
       "opportunity_score": 0.7,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "CN",
-      "event_name": "春节（补假）",
-      "event_date": "2027-02-09",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.69/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
-      "buyer_ready_date": "2027-01-19",
-      "submission_deadline": "2026-12-15",
-      "production_start": "2026-11-29",
-      "production_deadline": "2026-12-13",
-      "schedule_status": "on_time",
-      "creative_concept": "Documentary-style photograph capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "春节（补假） themed photograph",
-      "keywords": [
-        "春节（补假）",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6859,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "CN",
-      "event_name": "春节（补假）",
-      "event_date": "2027-02-09",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.69/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('CN', 2027)",
-      "buyer_ready_date": "2027-01-19",
-      "submission_deadline": "2026-12-15",
-      "production_start": "2026-11-29",
-      "production_deadline": "2026-12-13",
-      "schedule_status": "on_time",
-      "creative_concept": "Flat/vector illustration capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "春节（补假） themed vector illustration",
-      "keywords": [
-        "春节（补假）",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6859,
       "production_pipeline_status": "planned_blocked",
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
@@ -6815,6 +6646,56 @@
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
     {
+      "event_country": "KR",
+      "event_name": "설날 대체 휴일",
+      "event_date": "2027-02-09",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('KR', 2027)",
+      "buyer_ready_date": "2027-01-19",
+      "submission_deadline": "2026-12-15",
+      "production_start": "2026-11-29",
+      "production_deadline": "2026-12-13",
+      "schedule_status": "compressed",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around 설날 대체 휴일. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "설날 대체 휴일 themed photograph",
+      "keywords": [
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6435,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "KR",
+      "event_name": "설날 대체 휴일",
+      "event_date": "2027-02-09",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('KR', 2027)",
+      "buyer_ready_date": "2027-01-19",
+      "submission_deadline": "2026-12-15",
+      "production_start": "2026-11-29",
+      "production_deadline": "2026-12-13",
+      "schedule_status": "compressed",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around 설날 대체 휴일. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "설날 대체 휴일 themed vector illustration",
+      "keywords": [
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6435,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
       "event_country": "JP",
       "event_name": "建国記念の日",
       "event_date": "2027-02-11",
@@ -6911,68 +6792,6 @@
       "title": "天皇誕生日 themed vector illustration",
       "keywords": [
         "天皇誕生日",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6365,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "EG",
-      "event_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-      "event_date": "2027-01-28",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('EG', 2027)",
-      "buyer_ready_date": "2027-01-07",
-      "submission_deadline": "2026-12-03",
-      "production_start": "2026-11-17",
-      "production_deadline": "2026-12-01",
-      "schedule_status": "compressed",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي). Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي) themed photograph",
-      "keywords": [
-        "ثورة",
-        "يناير",
-        "وعيد",
-        "الشرطة",
-        "يوم",
-        "تعويضي",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6365,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "EG",
-      "event_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
-      "event_date": "2027-01-28",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.109) country_holidays('EG', 2027)",
-      "buyer_ready_date": "2027-01-07",
-      "submission_deadline": "2026-12-03",
-      "production_start": "2026-11-17",
-      "production_deadline": "2026-12-01",
-      "schedule_status": "compressed",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي). Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي) themed vector illustration",
-      "keywords": [
-        "ثورة",
-        "يناير",
-        "وعيد",
-        "الشرطة",
-        "يوم",
-        "تعويضي",
         "national holiday"
       ],
       "target_platform": "adobe_and_magnific",
