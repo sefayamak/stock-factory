@@ -162,7 +162,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -172,6 +173,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -490,7 +498,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -500,6 +509,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -694,7 +710,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -704,6 +721,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -860,7 +884,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -870,6 +895,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -932,7 +964,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -942,6 +975,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -1350,7 +1390,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1360,6 +1401,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -1788,7 +1836,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1798,6 +1847,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -1966,7 +2022,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1976,6 +2033,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -2212,7 +2276,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -2222,6 +2287,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -2950,7 +3022,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -2960,6 +3033,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -3056,6 +3136,28 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "ID:2027-03-10:hari raya idul fitri": {
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
+      "event": {
+        "country": "ID",
+        "english_name": "Hari Raya Idul Fitri",
+        "event_date": "2027-03-10"
+      },
+      "first_seen": "2026-12-02",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ID:2027-03-10:hari raya idul fitri (perkiraan)": {
       "alerted_thresholds": [
         120
@@ -3075,6 +3177,28 @@
         "event_date": "2027-03-10"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ID:2027-03-11:hari kedua dari hari raya idul fitri": {
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
+      "event": {
+        "country": "ID",
+        "english_name": "Hari kedua dari Hari Raya Idul Fitri",
+        "event_date": "2027-03-11"
+      },
+      "first_seen": "2026-12-02",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -3165,6 +3289,18 @@
         "event_date": "2027-05-06"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ID:2027-05-17:hari raya idul adha": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ID",
+        "english_name": "Hari Raya Idul Adha",
+        "event_date": "2027-05-17"
+      },
+      "first_seen": "2026-12-02",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -4016,6 +4152,28 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IN:2027-03-10:id-ul-fitr": {
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
+      "event": {
+        "country": "IN",
+        "english_name": "Id-ul-Fitr",
+        "event_date": "2027-03-10"
+      },
+      "first_seen": "2026-12-02",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2027-03-10:id-ul-fitr (estimated)": {
       "alerted_thresholds": [
         120
@@ -4118,6 +4276,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IN:2027-05-17:id-ul-zuha (bakrid)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IN",
+        "english_name": "Id-ul-Zuha (Bakrid)",
+        "event_date": "2027-05-17"
+      },
+      "first_seen": "2026-12-02",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2027-05-17:id-ul-zuha (bakrid) (estimated)": {
       "alerted_thresholds": [],
       "alerts": [],
@@ -4142,6 +4312,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IN:2027-06-16:muharram": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IN",
+        "english_name": "Muharram",
+        "event_date": "2027-06-16"
+      },
+      "first_seen": "2026-12-02",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2027-06-16:muharram (estimated)": {
       "alerted_thresholds": [],
       "alerts": [],
@@ -4151,6 +4333,18 @@
         "event_date": "2027-06-16"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IN:2027-08-15:independence day; milad-un-nabi": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IN",
+        "english_name": "Independence Day; Milad-un-Nabi",
+        "event_date": "2027-08-15"
+      },
+      "first_seen": "2026-12-02",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -4384,7 +4578,8 @@
     },
     "IR:2027-03-01:شهادت حضرت علی علیه السلام (تخمینی)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4392,6 +4587,13 @@
           "date": "2026-11-04",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4559,8 +4761,18 @@
       "production_status": "unknown"
     },
     "IR:2027-04-01:روز جمهوری اسلامی": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IR",
         "english_name": "روز جمهوری اسلامی",
@@ -4844,7 +5056,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -4854,6 +5067,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -5058,7 +5278,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5068,6 +5289,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -5386,7 +5614,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5396,6 +5625,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -5530,7 +5766,8 @@
     },
     "KR:2027-03-01:삼일절": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5538,6 +5775,13 @@
           "date": "2026-11-04",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5808,7 +6052,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5818,6 +6063,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6018,7 +6270,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6028,6 +6281,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6354,7 +6614,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6364,6 +6625,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6916,7 +7184,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6926,6 +7195,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": true,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6942,7 +7218,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6952,6 +7229,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7264,7 +7548,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -7274,6 +7559,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7610,7 +7902,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -7620,6 +7913,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7960,7 +8260,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -7970,6 +8271,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -8131,7 +8439,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-11-30",
-  "previous_scan_date": "2026-11-29",
+  "last_successful_scan_date": "2026-12-02",
+  "previous_scan_date": "2026-11-30",
   "schema_version": 1
 }
