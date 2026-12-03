@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-02T02:06:13.625557+00:00",
-  "scan_date": "2026-12-02",
+  "generated_at": "2026-12-03T06:59:51.192561+00:00",
+  "scan_date": "2026-12-03",
   "horizon": {
-    "start": "2026-12-02",
-    "end": "2027-12-02",
+    "start": "2026-12-03",
+    "end": "2027-12-03",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "46792422628",
+    "workflow_run_id": "47054301959",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -44,7 +44,7 @@
     "US",
     "ZA"
   ],
-  "events_indexed": 411,
+  "events_indexed": 412,
   "duplicate_event_groups": 12,
   "adapter_status": {
     "adobe": {
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-02",
-    "feed_generated_at": "2026-12-02T02:06:13.625557+00:00",
+    "calendar_generated_on": "2026-12-03",
+    "feed_generated_at": "2026-12-03T06:59:51.192561+00:00",
     "holidays_library": {
       "version": "0.110",
       "method": "offline rule-based computation at scan time",
@@ -651,271 +651,19 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 12,
-    "30": 69,
-    "60": 84,
+    "7": 15,
+    "30": 70,
+    "60": 85,
     "90": 110,
-    "180": 267,
-    "365": 411
+    "180": 268,
+    "365": 412
   },
   "alerts": [
     {
-      "country": "TH",
-      "event_date": "2026-12-31",
-      "local_name": "วันสิ้นปี",
-      "english_name": "วันสิ้นปี",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2026)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Bangkok",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 29,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": true
-    },
-    {
-      "country": "US",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "America/New_York",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "GB",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('GB', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/London",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "DE",
-      "event_date": "2027-01-01",
-      "local_name": "Neujahr",
-      "english_name": "Neujahr",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Berlin",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "FR",
-      "event_date": "2027-01-01",
-      "local_name": "Jour de l'an",
-      "english_name": "Jour de l'an",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('FR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Paris",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "TR",
-      "event_date": "2027-01-01",
-      "local_name": "Yılbaşı",
-      "english_name": "Yılbaşı",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Istanbul",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "IN",
-      "event_date": "2027-03-10",
-      "local_name": "Id-ul-Fitr",
-      "english_name": "Id-ul-Fitr",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Kolkata",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 98,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": true
-    },
-    {
-      "country": "CN",
-      "event_date": "2027-01-01",
-      "local_name": "元旦",
-      "english_name": "元旦",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Shanghai",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "JP",
-      "event_date": "2027-01-01",
-      "local_name": "元日",
-      "english_name": "元日",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Tokyo",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "ID",
-      "event_date": "2027-01-01",
-      "local_name": "Tahun Baru Masehi",
-      "english_name": "Tahun Baru Masehi",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Jakarta",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "ID",
-      "event_date": "2027-03-10",
-      "local_name": "Hari Raya Idul Fitri",
-      "english_name": "Hari Raya Idul Fitri",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Jakarta",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 98,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": true
-    },
-    {
-      "country": "ID",
-      "event_date": "2027-03-11",
-      "local_name": "Hari kedua dari Hari Raya Idul Fitri",
-      "english_name": "Hari kedua dari Hari Raya Idul Fitri",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Jakarta",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 99,
-      "threshold_days": 120,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        120
-      ],
-      "catch_up": true
-    },
-    {
       "country": "IR",
-      "event_date": "2027-04-01",
-      "local_name": "روز جمهوری اسلامی",
-      "english_name": "روز جمهوری اسلامی",
+      "event_date": "2027-04-02",
+      "local_name": "روز طبیعت",
+      "english_name": "روز طبیعت",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IR', 2027)",
       "verified_at": "",
@@ -933,94 +681,10 @@
       "catch_up": false
     },
     {
-      "country": "IR",
-      "event_date": "2027-03-01",
-      "local_name": "شهادت حضرت علی علیه السلام (تخمینی)",
-      "english_name": "شهادت حضرت علی علیه السلام (تخمینی)",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Tehran",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 89,
-      "threshold_days": 90,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        90
-      ],
-      "catch_up": true
-    },
-    {
-      "country": "BR",
-      "event_date": "2027-01-01",
-      "local_name": "Confraternização Universal",
-      "english_name": "Confraternização Universal",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('BR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "America/Sao_Paulo",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "AU",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('AU', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Australia/Sydney",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "ZA",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ZA', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Johannesburg",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
       "country": "AR",
-      "event_date": "2027-01-01",
-      "local_name": "Año Nuevo",
-      "english_name": "Año Nuevo",
+      "event_date": "2027-04-02",
+      "local_name": "Día del Veterano y de los Caidos en la Guerra de Malvinas",
+      "english_name": "Día del Veterano y de los Caidos en la Guerra de Malvinas",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('AR', 2027)",
       "verified_at": "",
@@ -1029,40 +693,19 @@
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "S",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
       "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "CA",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CA', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "America/Toronto",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
+        120
       ],
       "catch_up": false
     },
     {
       "country": "MX",
-      "event_date": "2027-01-01",
-      "local_name": "Año Nuevo",
-      "english_name": "Año Nuevo",
+      "event_date": "2027-02-01",
+      "local_name": "Día de la Constitución",
+      "english_name": "Día de la Constitución",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('MX', 2027)",
       "verified_at": "",
@@ -1071,103 +714,19 @@
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
+      "days_out": 60,
+      "threshold_days": 60,
+      "urgency": "urgent",
       "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "NG",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NG', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Lagos",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "KR",
-      "event_date": "2027-01-01",
-      "local_name": "신정연휴",
-      "english_name": "신정연휴",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Seoul",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "KR",
-      "event_date": "2027-03-01",
-      "local_name": "삼일절",
-      "english_name": "삼일절",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Seoul",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 89,
-      "threshold_days": 90,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        90
-      ],
-      "catch_up": true
-    },
-    {
-      "country": "TH",
-      "event_date": "2027-01-01",
-      "local_name": "วันขึ้นปีใหม่",
-      "english_name": "วันขึ้นปีใหม่",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Bangkok",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
+        60
       ],
       "catch_up": false
     },
     {
       "country": "NZ",
-      "event_date": "2027-01-01",
-      "local_name": "New Year's Day",
-      "english_name": "New Year's Day",
+      "event_date": "2027-01-02",
+      "local_name": "Day after New Year's Day",
+      "english_name": "Day after New Year's Day",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NZ', 2027)",
       "verified_at": "",
@@ -1183,57 +742,15 @@
         30
       ],
       "catch_up": false
-    },
-    {
-      "country": "ES",
-      "event_date": "2027-01-01",
-      "local_name": "Año Nuevo",
-      "english_name": "Año Nuevo",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ES', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Madrid",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "IT",
-      "event_date": "2027-01-01",
-      "local_name": "Capodanno",
-      "english_name": "Capodanno",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IT', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Europe/Rome",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
     }
   ],
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-02",
-    "previous_scan_date": "2026-11-30",
-    "scan_gap_days": 2,
-    "events_tracked": 436,
+    "last_successful_scan_date": "2026-12-03",
+    "previous_scan_date": "2026-12-02",
+    "scan_gap_days": 1,
+    "events_tracked": 437,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
   },
   "missed_opportunities": [],
@@ -2086,6 +1603,54 @@
         "submission_deadline": "2027-01-29",
         "production_deadline": "2027-01-27",
         "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.85,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.6,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.85 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.60 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.644 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "IN",
+        "event_date": "2027-04-14",
+        "local_name": "Dr. B. R. Ambedkar's Jayanti",
+        "english_name": "Dr. B. R. Ambedkar's Jayanti",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Kolkata",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6435,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-04-14",
+        "buyer_ready_date": "2027-03-24",
+        "submission_deadline": "2027-02-17",
+        "production_deadline": "2027-02-15",
+        "production_start": "2027-02-01",
         "status": "on_time"
       },
       "factors": {
@@ -2976,6 +2541,54 @@
     },
     {
       "event": {
+        "country": "MX",
+        "event_date": "2027-03-15",
+        "local_name": "Natalicio de Benito Juárez",
+        "english_name": "Natalicio de Benito Juárez",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('MX', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "America/Mexico_City",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6153,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-15",
+        "buyer_ready_date": "2027-02-22",
+        "submission_deadline": "2027-01-18",
+        "production_deadline": "2027-01-16",
+        "production_start": "2027-01-02",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.4,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.40 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.615 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
         "country": "IN",
         "event_date": "2027-03-22",
         "local_name": "Holi",
@@ -3158,54 +2771,6 @@
         "market_size: value=0.35 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=0.80 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.608 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "IN",
-        "event_date": "2027-04-14",
-        "local_name": "Dr. B. R. Ambedkar's Jayanti",
-        "english_name": "Dr. B. R. Ambedkar's Jayanti",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Kolkata",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6082,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-04-14",
-        "buyer_ready_date": "2027-03-24",
-        "submission_deadline": "2027-02-17",
-        "production_deadline": "2027-02-15",
-        "production_start": "2027-02-01",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.85,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.4,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.85 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.40 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
         "buyer_intent: value=0.70 weight=0.12",
         "cultural_accuracy_risk: value=0.70 weight=0.08",
@@ -3590,54 +3155,6 @@
         "market_size: value=0.55 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "SA",
-        "event_date": "2027-03-09",
-        "local_name": "عطلة عيد الفطر",
-        "english_name": "عطلة عيد الفطر",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('SA', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Riyadh",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-09",
-        "buyer_ready_date": "2027-02-16",
-        "submission_deadline": "2027-01-12",
-        "production_deadline": "2027-01-10",
-        "production_start": "2026-12-27",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
         "buyer_intent: value=0.70 weight=0.12",
         "cultural_accuracy_risk: value=0.70 weight=0.08",
@@ -7004,6 +6521,62 @@
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
     {
+      "event_country": "IN",
+      "event_name": "Dr. B. R. Ambedkar's Jayanti",
+      "event_date": "2027-04-14",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+      "buyer_ready_date": "2027-03-24",
+      "submission_deadline": "2027-02-17",
+      "production_start": "2027-02-01",
+      "production_deadline": "2027-02-15",
+      "schedule_status": "on_time",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around Dr. B. R. Ambedkar's Jayanti. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Dr. B. R. Ambedkar's Jayanti themed photograph",
+      "keywords": [
+        "dr.",
+        "ambedkar's",
+        "jayanti",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6435,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "IN",
+      "event_name": "Dr. B. R. Ambedkar's Jayanti",
+      "event_date": "2027-04-14",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+      "buyer_ready_date": "2027-03-24",
+      "submission_deadline": "2027-02-17",
+      "production_start": "2027-02-01",
+      "production_deadline": "2027-02-15",
+      "schedule_status": "on_time",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around Dr. B. R. Ambedkar's Jayanti. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Dr. B. R. Ambedkar's Jayanti themed vector illustration",
+      "keywords": [
+        "dr.",
+        "ambedkar's",
+        "jayanti",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6435,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
       "event_country": "KR",
       "event_name": "설날",
       "event_date": "2027-02-07",
@@ -7316,60 +6889,6 @@
       ],
       "target_platform": "adobe_and_magnific",
       "opportunity_score": 0.6365,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "AR",
-      "event_name": "Lunes de Carnaval",
-      "event_date": "2027-02-08",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.63/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('AR', 2027)",
-      "buyer_ready_date": "2027-01-18",
-      "submission_deadline": "2026-12-14",
-      "production_start": "2026-11-28",
-      "production_deadline": "2026-12-12",
-      "schedule_status": "compressed",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around Lunes de Carnaval. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Lunes de Carnaval themed photograph",
-      "keywords": [
-        "lunes",
-        "carnaval",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6294,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "AR",
-      "event_name": "Lunes de Carnaval",
-      "event_date": "2027-02-08",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.63/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('AR', 2027)",
-      "buyer_ready_date": "2027-01-18",
-      "submission_deadline": "2026-12-14",
-      "production_start": "2026-11-28",
-      "production_deadline": "2026-12-12",
-      "schedule_status": "compressed",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around Lunes de Carnaval. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Lunes de Carnaval themed vector illustration",
-      "keywords": [
-        "lunes",
-        "carnaval",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6294,
       "production_pipeline_status": "planned_blocked",
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     }

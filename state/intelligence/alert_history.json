@@ -319,8 +319,18 @@
       "production_status": "unknown"
     },
     "AR:2027-04-02:día del veterano y de los caidos en la guerra de malvinas": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-03",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "AR",
         "english_name": "Día del Veterano y de los Caidos en la Guerra de Malvinas",
@@ -2984,6 +2994,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "GLOBAL:2027-12-03:international day of persons with disabilities": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GLOBAL",
+        "english_name": "International Day of Persons with Disabilities",
+        "event_date": "2027-12-03"
+      },
+      "first_seen": "2026-12-03",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ID:2026-12-25:hari raya natal": {
       "alerted_thresholds": [
         120,
@@ -4783,8 +4805,18 @@
       "production_status": "unknown"
     },
     "IR:2027-04-02:روز طبیعت": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-03",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IR",
         "english_name": "روز طبیعت",
@@ -6085,7 +6117,8 @@
     "MX:2027-02-01:día de la constitución": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -6094,6 +6127,13 @@
           "thresholds": [
             120,
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-03",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -6648,7 +6688,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6658,6 +6699,13 @@
             120,
             90,
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-03",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -8439,7 +8487,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-02",
-  "previous_scan_date": "2026-11-30",
+  "last_successful_scan_date": "2026-12-03",
+  "previous_scan_date": "2026-12-02",
   "schema_version": 1
 }
