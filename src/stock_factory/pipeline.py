@@ -87,7 +87,16 @@ def run(day: str, target: int, dry_run: bool) -> dict:
                     tracker.record_rejection(asset.origin_name, reason, 'qc')
                     rows.append({'job_id': asset.origin_name, 'status': 'REJECTED_QC', 'reason': reason, 'source': asset.source})
                     continue
-                jpeg = convert_jpeg(asset.data)
+                try:
+                    jpeg = convert_jpeg(asset.data)
+                except OSError:
+                    reason = 'jpeg_encode_failed'
+                    tracker.record_rejection(asset.origin_name, reason, 'qc')
+                    # The original manual input remains in inbox/_claimed for inspection/retry.
+                    # Keep processing other inputs and do not record this file in the SHA ledger.
+                    rows.append({'job_id': asset.origin_name, 'status': 'REJECTED_QC',
+                                 'reason': reason, 'source': asset.source})
+                    continue
                 if len(jpeg) < config.MIN_BYTES:
                     tracker.record_rejection(asset.origin_name, 'filesize_below_min', 'qc')
                     rows.append({'job_id': asset.origin_name, 'status': 'REJECTED_QC', 'reason': 'filesize_below_min', 'source': asset.source})
