@@ -21,7 +21,7 @@ class RunTracker:
         self.rejections.append({'file': filename, 'reason': reason, 'stage': stage})
         self.record('qc_rejected' if stage == 'qc' else 'duplicate_rejected')
 
-    def finalize(self, state_dir: Path, day: str) -> dict:
+    def finalize(self, state_dir: Path, day: str, *, run_context: dict | None = None) -> dict:
         state_dir.mkdir(parents=True, exist_ok=True)
         summary = {
             'day': day,
@@ -30,5 +30,7 @@ class RunTracker:
             'counts': self.counts,
             'rejections': self.rejections,
         }
+        if run_context is not None:
+            summary['run'] = run_context
         (state_dir / f'run-{day}.json').write_text(json.dumps(summary, indent=2))
         return summary
