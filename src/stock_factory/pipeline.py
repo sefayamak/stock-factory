@@ -130,7 +130,18 @@ def run(day: str, target: int, dry_run: bool) -> dict:
         writer.writeheader()
         writer.writerows(rows)
 
-    summary = tracker.finalize(config.STATE_DIR, day)
+    run_context = {
+        'mode': 'dry_run' if dry_run else 'execute',
+        'requested_assets': target,
+        'prompts_planned': len(queue),
+        'adobe_enabled': config.ADOBE_MARKETPLACE_ACTIVE,
+        'local_pending_human_qc': {
+            name: sum(row.get('drive_queue') == name for row in rows)
+            for name in ('adobe', 'magnific')
+        },
+        'marketplace_submitted': 0,
+    }
+    summary = tracker.finalize(config.STATE_DIR, day, run_context=run_context)
     report_path = reporting.write_report(summary, config.STATE_DIR)
     print(report_path.read_text())
     return summary
