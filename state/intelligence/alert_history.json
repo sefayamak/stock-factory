@@ -4827,8 +4827,18 @@
       "production_status": "unknown"
     },
     "IR:2027-04-03:شهادت امام جعفر صادق علیه السلام (تخمینی)": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-04",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IR",
         "english_name": "شهادت امام جعفر صادق علیه السلام (تخمینی)",
@@ -8487,7 +8497,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-03",
-  "previous_scan_date": "2026-12-02",
+  "last_successful_scan_date": "2026-12-04",
+  "previous_scan_date": "2026-12-03",
   "schema_version": 1
 }
