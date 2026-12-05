@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-04T14:41:16.973834+00:00",
-  "scan_date": "2026-12-04",
+  "generated_at": "2026-12-05T15:30:04.777732+00:00",
+  "scan_date": "2026-12-05",
   "horizon": {
-    "start": "2026-12-04",
-    "end": "2027-12-04",
+    "start": "2026-12-05",
+    "end": "2027-12-05",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "47356528553",
+    "workflow_run_id": "47536513221",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -44,7 +44,7 @@
     "US",
     "ZA"
   ],
-  "events_indexed": 411,
+  "events_indexed": 412,
   "duplicate_event_groups": 12,
   "adapter_status": {
     "adobe": {
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-04",
-    "feed_generated_at": "2026-12-04T14:41:16.973834+00:00",
+    "calendar_generated_on": "2026-12-05",
+    "feed_generated_at": "2026-12-05T15:30:04.777732+00:00",
     "holidays_library": {
       "version": "0.110",
       "method": "offline rule-based computation at scan time",
@@ -651,32 +651,32 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 15,
-    "30": 69,
+    "7": 16,
+    "30": 70,
     "60": 84,
     "90": 109,
-    "180": 268,
-    "365": 411
+    "180": 269,
+    "365": 412
   },
   "alerts": [
     {
-      "country": "IR",
-      "event_date": "2027-04-03",
-      "local_name": "شهادت امام جعفر صادق علیه السلام (تخمینی)",
-      "english_name": "شهادت امام جعفر صادق علیه السلام (تخمینی)",
+      "country": "NZ",
+      "event_date": "2027-01-04",
+      "local_name": "Day after New Year's Day (observed)",
+      "english_name": "Day after New Year's Day (observed)",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IR', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NZ', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Asia/Tehran",
+      "timezone": "Pacific/Auckland",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 120,
-      "threshold_days": 120,
-      "urgency": "ok",
+      "hemisphere": "S",
+      "days_out": 30,
+      "threshold_days": 30,
+      "urgency": "late",
       "thresholds_crossed": [
-        120
+        30
       ],
       "catch_up": false
     }
@@ -684,8 +684,8 @@
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-04",
-    "previous_scan_date": "2026-12-03",
+    "last_successful_scan_date": "2026-12-05",
+    "previous_scan_date": "2026-12-04",
     "scan_gap_days": 1,
     "events_tracked": 437,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"

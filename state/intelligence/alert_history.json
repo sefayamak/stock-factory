@@ -6732,7 +6732,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -6748,6 +6749,13 @@
           "date": "2026-11-05",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-05",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7602,6 +7610,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "TH:2027-12-05:วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; วันชาติ; วันพ่อแห่งชาติ": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TH",
+        "english_name": "วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; วันชาติ; วันพ่อแห่งชาติ",
+        "event_date": "2027-12-05"
+      },
+      "first_seen": "2026-12-05",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "TR:2027-01-01:yılbaşı": {
       "alerted_thresholds": [
         120,
@@ -8184,34 +8204,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "ZA:2026-11-04:local government elections": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "ZA",
-        "english_name": "Local Government Elections",
-        "event_date": "2026-11-04"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "ZA:2026-12-16:day of reconciliation": {
       "alerted_thresholds": [
         120,
@@ -8497,7 +8489,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-04",
-  "previous_scan_date": "2026-12-03",
+  "last_successful_scan_date": "2026-12-05",
+  "previous_scan_date": "2026-12-04",
   "schema_version": 1
 }
