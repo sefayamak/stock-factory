@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-05T15:30:04.777732+00:00",
-  "scan_date": "2026-12-05",
+  "generated_at": "2026-12-06T15:33:32.845839+00:00",
+  "scan_date": "2026-12-06",
   "horizon": {
-    "start": "2026-12-05",
-    "end": "2027-12-05",
+    "start": "2026-12-06",
+    "end": "2027-12-06",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "47536513221",
+    "workflow_run_id": "47667626422",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-05",
-    "feed_generated_at": "2026-12-05T15:30:04.777732+00:00",
+    "calendar_generated_on": "2026-12-06",
+    "feed_generated_at": "2026-12-06T15:33:32.845839+00:00",
     "holidays_library": {
       "version": "0.110",
       "method": "offline rule-based computation at scan time",
@@ -651,24 +651,66 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 16,
-    "30": 70,
-    "60": 84,
-    "90": 109,
+    "7": 14,
+    "30": 69,
+    "60": 82,
+    "90": 108,
     "180": 269,
     "365": 412
   },
   "alerts": [
     {
-      "country": "NZ",
-      "event_date": "2027-01-04",
-      "local_name": "Day after New Year's Day (observed)",
-      "english_name": "Day after New Year's Day (observed)",
+      "country": "IN",
+      "event_date": "2027-03-06",
+      "local_name": "Maha Shivaratri",
+      "english_name": "Maha Shivaratri",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NZ', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Pacific/Auckland",
+      "timezone": "Asia/Kolkata",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "CN",
+      "event_date": "2027-04-05",
+      "local_name": "清明节",
+      "english_name": "清明节",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Asia/Shanghai",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        120
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "ID",
+      "event_date": "2027-01-05",
+      "local_name": "Isra Mikraj Nabi Muhammad",
+      "english_name": "Isra Mikraj Nabi Muhammad",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Asia/Jakarta",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "S",
@@ -684,10 +726,10 @@
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-05",
-    "previous_scan_date": "2026-12-04",
+    "last_successful_scan_date": "2026-12-06",
+    "previous_scan_date": "2026-12-05",
     "scan_gap_days": 1,
-    "events_tracked": 437,
+    "events_tracked": 439,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
   },
   "missed_opportunities": [],
@@ -700,6 +742,54 @@
     "note": "Defaults are documented assumptions (see deadlines.py), overridable via TI_* env vars."
   },
   "top_opportunities": [
+    {
+      "event": {
+        "country": "US",
+        "event_date": "2027-02-15",
+        "local_name": "Washington's Birthday",
+        "english_name": "Washington's Birthday",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "America/New_York",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.7353,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-15",
+        "buyer_ready_date": "2027-01-25",
+        "submission_deadline": "2026-12-21",
+        "production_deadline": "2026-12-19",
+        "production_start": "2026-12-05",
+        "status": "compressed"
+      },
+      "factors": {
+        "market_size": 1.0,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 1.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=1.00 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=1.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.735 (demand basis: calendar_predicted_demand)"
+      ]
+    },
     {
       "event": {
         "country": "CN",
@@ -986,54 +1076,6 @@
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.721 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "US",
-        "event_date": "2027-02-15",
-        "local_name": "Washington's Birthday",
-        "english_name": "Washington's Birthday",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "America/New_York",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.7,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-02-15",
-        "buyer_ready_date": "2027-01-25",
-        "submission_deadline": "2026-12-21",
-        "production_deadline": "2026-12-19",
-        "production_start": "2026-12-05",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 1.0,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=1.00 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.700 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -2766,6 +2808,54 @@
     },
     {
       "event": {
+        "country": "IN",
+        "event_date": "2027-05-17",
+        "local_name": "Id-ul-Zuha (Bakrid)",
+        "english_name": "Id-ul-Zuha (Bakrid)",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Kolkata",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6082,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-05-17",
+        "buyer_ready_date": "2027-04-26",
+        "submission_deadline": "2027-03-22",
+        "production_deadline": "2027-03-20",
+        "production_start": "2027-03-06",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.85,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.4,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.85 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.40 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.608 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
         "country": "KR",
         "event_date": "2027-03-01",
         "local_name": "삼일절",
@@ -3044,54 +3134,6 @@
         "market_size: value=0.55 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "SA",
-        "event_date": "2027-03-09",
-        "local_name": "عطلة عيد الفطر",
-        "english_name": "عطلة عيد الفطر",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('SA', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Riyadh",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-09",
-        "buyer_ready_date": "2027-02-16",
-        "submission_deadline": "2027-01-12",
-        "production_deadline": "2027-01-10",
-        "production_start": "2026-12-27",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
         "buyer_intent: value=0.70 weight=0.12",
         "cultural_accuracy_risk: value=0.70 weight=0.08",
@@ -5313,54 +5355,6 @@
     {
       "event": {
         "country": "TH",
-        "event_date": "2026-12-05",
-        "local_name": "วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; วันชาติ; วันพ่อแห่งชาติ",
-        "english_name": "วันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; วันชาติ; วันพ่อแห่งชาติ",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Bangkok",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.46,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-05",
-        "buyer_ready_date": "2026-11-14",
-        "submission_deadline": "2026-10-10",
-        "production_deadline": "2026-10-08",
-        "production_start": "2026-09-24",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "TH",
         "event_date": "2026-12-07",
         "local_name": "ชดเชยวันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; ชดเชยวันชาติ; ชดเชยวันพ่อแห่งชาติ",
         "english_name": "ชดเชยวันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; ชดเชยวันชาติ; ชดเชยวันพ่อแห่งชาติ",
@@ -5501,10 +5495,112 @@
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
       ]
+    },
+    {
+      "event": {
+        "country": "NG",
+        "event_date": "2027-01-01",
+        "local_name": "New Year's Day",
+        "english_name": "New Year's Day",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NG', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Lagos",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
     }
   ],
-  "late_opportunities_total": 83,
+  "late_opportunities_total": 81,
   "creative_briefs": [
+    {
+      "event_country": "US",
+      "event_name": "Washington's Birthday",
+      "event_date": "2027-02-15",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.74/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
+      "buyer_ready_date": "2027-01-25",
+      "submission_deadline": "2026-12-21",
+      "production_start": "2026-12-05",
+      "production_deadline": "2026-12-19",
+      "schedule_status": "compressed",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around Washington's Birthday. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Washington's Birthday themed photograph",
+      "keywords": [
+        "washington's",
+        "birthday",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.7353,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "US",
+      "event_name": "Washington's Birthday",
+      "event_date": "2027-02-15",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.74/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
+      "buyer_ready_date": "2027-01-25",
+      "submission_deadline": "2026-12-21",
+      "production_start": "2026-12-05",
+      "production_deadline": "2026-12-19",
+      "schedule_status": "compressed",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around Washington's Birthday. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Washington's Birthday themed vector illustration",
+      "keywords": [
+        "washington's",
+        "birthday",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.7353,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
     {
       "event_country": "CN",
       "event_name": "春节",
@@ -5808,60 +5904,6 @@
       ],
       "target_platform": "adobe_and_magnific",
       "opportunity_score": 0.7212,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "US",
-      "event_name": "Washington's Birthday",
-      "event_date": "2027-02-15",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.70/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
-      "buyer_ready_date": "2027-01-25",
-      "submission_deadline": "2026-12-21",
-      "production_start": "2026-12-05",
-      "production_deadline": "2026-12-19",
-      "schedule_status": "on_time",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around Washington's Birthday. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Washington's Birthday themed photograph",
-      "keywords": [
-        "washington's",
-        "birthday",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.7,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "US",
-      "event_name": "Washington's Birthday",
-      "event_date": "2027-02-15",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.70/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('US', 2027)",
-      "buyer_ready_date": "2027-01-25",
-      "submission_deadline": "2026-12-21",
-      "production_start": "2026-12-05",
-      "production_deadline": "2026-12-19",
-      "schedule_status": "on_time",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around Washington's Birthday. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Washington's Birthday themed vector illustration",
-      "keywords": [
-        "washington's",
-        "birthday",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.7,
       "production_pipeline_status": "planned_blocked",
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },

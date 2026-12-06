@@ -1185,8 +1185,18 @@
       "production_status": "unknown"
     },
     "CN:2027-04-05:清明节": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-06",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "CN",
         "english_name": "清明节",
@@ -1963,6 +1973,18 @@
         "event_date": "2027-11-01"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ES:2027-12-06:día de la constitución española": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ES",
+        "english_name": "Día de la Constitución Española",
+        "event_date": "2027-12-06"
+      },
+      "first_seen": "2026-12-06",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -3078,7 +3100,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -3094,6 +3117,13 @@
           "date": "2026-11-06",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-06",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -4154,7 +4184,8 @@
     },
     "IN:2027-03-06:maha shivaratri": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4162,6 +4193,13 @@
           "date": "2026-11-06",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-06",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7622,6 +7660,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "TH:2027-12-06:ชดเชยวันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; ชดเชยวันชาติ; ชดเชยวันพ่อแห่งชาติ": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TH",
+        "english_name": "ชดเชยวันคล้ายวันเฉลิมพระชนมพรรษาพระบาทสมเด็จพระบรมชนกาธิเบศร มหาภูมิพลอดุลยเดชมหาราช บรมนาถบพิตร; ชดเชยวันชาติ; ชดเชยวันพ่อแห่งชาติ",
+        "event_date": "2027-12-06"
+      },
+      "first_seen": "2026-12-06",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "TR:2027-01-01:yılbaşı": {
       "alerted_thresholds": [
         120,
@@ -8489,7 +8539,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-05",
-  "previous_scan_date": "2026-12-04",
+  "last_successful_scan_date": "2026-12-06",
+  "previous_scan_date": "2026-12-05",
   "schema_version": 1
 }
