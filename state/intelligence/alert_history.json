@@ -1007,7 +1007,8 @@
     "CN:2027-02-05:农历除夕": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1022,6 +1023,13 @@
           "date": "2026-11-07",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-07",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1890,7 +1898,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1906,6 +1915,13 @@
           "date": "2026-11-07",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-07",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -4546,7 +4562,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -4562,6 +4579,13 @@
           "date": "2026-11-07",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-07",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -5170,7 +5194,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5186,6 +5211,13 @@
           "date": "2026-11-07",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-07",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7445,8 +7477,18 @@
       "production_status": "unknown"
     },
     "TH:2027-04-06:วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-07",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TH",
         "english_name": "วันพระบาทสมเด็จพระพุทธยอดฟ้าจุฬาโลกมหาราช และวันที่ระลึกมหาจักรีบรมราชวงศ์",
@@ -8539,7 +8581,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-06",
-  "previous_scan_date": "2026-12-05",
+  "last_successful_scan_date": "2026-12-07",
+  "previous_scan_date": "2026-12-06",
   "schema_version": 1
 }
