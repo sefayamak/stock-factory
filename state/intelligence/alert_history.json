@@ -436,6 +436,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "AR:2027-12-08:inmaculada concepción de maría": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AR",
+        "english_name": "Inmaculada Concepción de María",
+        "event_date": "2027-12-08"
+      },
+      "first_seen": "2026-12-08",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "AU:2026-12-25:christmas day": {
       "alerted_thresholds": [
         120,
@@ -1045,7 +1057,8 @@
     "CN:2027-02-06:春节": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1060,6 +1073,13 @@
           "date": "2026-11-08",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1544,7 +1564,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1560,6 +1581,13 @@
           "date": "2026-11-08",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -2001,6 +2029,18 @@
         "event_date": "2027-12-06"
       },
       "first_seen": "2026-12-06",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ES:2027-12-08:inmaculada concepción": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ES",
+        "english_name": "Inmaculada Concepción",
+        "event_date": "2027-12-08"
+      },
+      "first_seen": "2026-12-08",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -2650,7 +2690,8 @@
     },
     "GLOBAL:2027-03-08:international women's day": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2658,6 +2699,13 @@
           "date": "2026-11-08",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -2781,8 +2829,18 @@
       "production_status": "unknown"
     },
     "GLOBAL:2027-04-07:world health day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "GLOBAL",
         "english_name": "World Health Day",
@@ -3155,7 +3213,8 @@
     "ID:2027-02-06:tahun baru imlek": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -3171,6 +3230,13 @@
           "thresholds": [
             90
           ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            60
+          ]
         }
       ],
       "event": {
@@ -3184,7 +3250,8 @@
     },
     "ID:2027-03-08:hari suci nyepi": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -3192,6 +3259,13 @@
           "date": "2026-11-08",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5358,6 +5432,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IT:2027-12-08:immacolata concezione": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IT",
+        "english_name": "Immacolata Concezione",
+        "event_date": "2027-12-08"
+      },
+      "first_seen": "2026-12-08",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "JP:2026-11-23:勤労感謝の日": {
       "alerted_thresholds": [
         120,
@@ -5759,7 +5845,8 @@
     "KR:2027-02-06:설날 전날": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -5774,6 +5861,13 @@
           "date": "2026-11-08",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -6841,7 +6935,8 @@
     "NZ:2027-02-06:waitangi day": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -6856,6 +6951,13 @@
           "date": "2026-11-08",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-08",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -8581,7 +8683,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-07",
-  "previous_scan_date": "2026-12-06",
+  "last_successful_scan_date": "2026-12-08",
+  "previous_scan_date": "2026-12-07",
   "schema_version": 1
 }
