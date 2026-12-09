@@ -1095,7 +1095,8 @@
     "CN:2027-02-07:春节": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1110,6 +1111,13 @@
           "date": "2026-11-09",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-09",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1634,7 +1642,8 @@
     },
     "EG:2027-03-09:عيد الفطر المبارك (تقديري)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -1642,6 +1651,13 @@
           "date": "2026-11-09",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-09",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4150,34 +4166,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "IN:2026-11-08:diwali (deepavali)": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "IN",
-        "english_name": "Diwali (Deepavali)",
-        "event_date": "2026-11-08"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "IN:2026-11-24:guru nanak's jayanti": {
       "alerted_thresholds": [
         120,
@@ -5883,7 +5871,8 @@
     "KR:2027-02-07:설날": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -5898,6 +5887,13 @@
           "date": "2026-11-09",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-09",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -7136,7 +7132,8 @@
     },
     "SA:2027-03-09:عطلة عيد الفطر": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7144,6 +7141,13 @@
           "date": "2026-11-09",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-09",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7852,7 +7856,8 @@
     },
     "TR:2027-03-09:ramazan bayramı": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7860,6 +7865,13 @@
           "date": "2026-11-09",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-09",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8683,7 +8695,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-08",
-  "previous_scan_date": "2026-12-07",
+  "last_successful_scan_date": "2026-12-09",
+  "previous_scan_date": "2026-12-08",
   "schema_version": 1
 }
