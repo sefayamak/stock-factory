@@ -1,33 +1,5 @@
 {
   "events": {
-    "AR:2026-11-09:visita de su santidad el papa león xiv": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "AR",
-        "english_name": "Visita de Su Santidad el Papa León XIV",
-        "event_date": "2026-11-09"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "AR:2026-11-23:día de la soberanía nacional": {
       "alerted_thresholds": [
         120,
@@ -195,7 +167,8 @@
     "AR:2027-02-08:lunes de carnaval": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -210,6 +183,13 @@
           "date": "2026-11-10",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1133,7 +1113,8 @@
     "CN:2027-02-08:春节": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1148,6 +1129,13 @@
           "date": "2026-11-10",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1672,7 +1660,8 @@
     },
     "EG:2027-03-10:عيد الفطر المبارك (تقديري)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -1680,6 +1669,13 @@
           "date": "2026-11-10",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -3118,6 +3114,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "GLOBAL:2027-12-10:human rights day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GLOBAL",
+        "english_name": "Human Rights Day",
+        "event_date": "2027-12-10"
+      },
+      "first_seen": "2026-12-10",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ID:2026-12-25:hari raya natal": {
       "alerted_thresholds": [
         120,
@@ -3296,7 +3304,8 @@
     },
     "ID:2027-03-10:hari raya idul fitri": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -3304,6 +3313,13 @@
           "date": "2026-12-02",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -3532,34 +3548,6 @@
       },
       "first_seen": "2026-11-04",
       "missed_reported_on": null,
-      "production_status": "unknown"
-    },
-    "IL:2026-11-09:סיגד": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "IL",
-        "english_name": "סיגד",
-        "event_date": "2026-11-09"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
       "production_status": "unknown"
     },
     "IL:2026-12-05:חנוכה": {
@@ -4292,7 +4280,8 @@
     },
     "IN:2027-03-10:id-ul-fitr": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4300,6 +4289,13 @@
           "date": "2026-12-02",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4754,7 +4750,8 @@
     },
     "IR:2027-03-10:عید سعید فطر (تخمینی)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4762,6 +4759,13 @@
           "date": "2026-11-10",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5909,7 +5913,8 @@
     "KR:2027-02-08:설날 다음날": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -5924,6 +5929,13 @@
           "date": "2026-11-10",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -6512,7 +6524,8 @@
     },
     "NG:2027-03-10:id el fitr (estimated)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -6520,6 +6533,13 @@
           "date": "2026-11-10",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -6969,7 +6989,8 @@
     "NZ:2027-02-08:waitangi day (observed)": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -6984,6 +7005,13 @@
           "date": "2026-11-10",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -7162,7 +7190,8 @@
     },
     "SA:2027-03-10:عطلة عيد الفطر": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7170,6 +7199,13 @@
           "date": "2026-11-10",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7494,7 +7530,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -7510,6 +7547,13 @@
           "date": "2026-11-10",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7820,6 +7864,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "TH:2027-12-10:วันรัฐธรรมนูญ": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TH",
+        "english_name": "วันรัฐธรรมนูญ",
+        "event_date": "2027-12-10"
+      },
+      "first_seen": "2026-12-10",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "TR:2027-01-01:yılbaşı": {
       "alerted_thresholds": [
         120,
@@ -7886,7 +7942,8 @@
     },
     "TR:2027-03-10:ramazan bayramı": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7894,6 +7951,13 @@
           "date": "2026-11-10",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-10",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8695,7 +8759,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-09",
-  "previous_scan_date": "2026-12-08",
+  "last_successful_scan_date": "2026-12-10",
+  "previous_scan_date": "2026-12-09",
   "schema_version": 1
 }
