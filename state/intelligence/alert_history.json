@@ -205,7 +205,8 @@
     "AR:2027-02-09:martes de carnaval": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -220,6 +221,13 @@
           "date": "2026-11-11",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -1151,7 +1159,8 @@
     "CN:2027-02-09:春节（补假）": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1166,6 +1175,13 @@
           "date": "2026-11-11",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -3356,7 +3372,8 @@
     },
     "ID:2027-03-11:hari kedua dari hari raya idul fitri": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -3364,6 +3381,13 @@
           "date": "2026-12-02",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4780,7 +4804,8 @@
     },
     "IR:2027-03-11:تعطیل به مناسبت عید سعید فطر (تخمینی)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4788,6 +4813,13 @@
           "date": "2026-11-11",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5951,7 +5983,8 @@
     "KR:2027-02-09:설날 대체 휴일": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -5966,6 +5999,13 @@
           "date": "2026-11-11",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -6554,7 +6594,8 @@
     },
     "NG:2027-03-11:id el fitr holiday (estimated)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -6562,6 +6603,13 @@
           "date": "2026-11-11",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7220,7 +7268,8 @@
     },
     "SA:2027-03-11:عطلة عيد الفطر": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7228,6 +7277,13 @@
           "date": "2026-11-11",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7972,7 +8028,8 @@
     },
     "TR:2027-03-11:ramazan bayramı": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7980,6 +8037,13 @@
           "date": "2026-11-11",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-11",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8759,7 +8823,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-10",
-  "previous_scan_date": "2026-12-09",
+  "last_successful_scan_date": "2026-12-11",
+  "previous_scan_date": "2026-12-10",
   "schema_version": 1
 }

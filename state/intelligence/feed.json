@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-10T22:28:04.630408+00:00",
-  "scan_date": "2026-12-10",
+  "generated_at": "2026-12-11T23:17:25.989632+00:00",
+  "scan_date": "2026-12-11",
   "horizon": {
-    "start": "2026-12-10",
-    "end": "2027-12-10",
+    "start": "2026-12-11",
+    "end": "2027-12-11",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "48662590585",
+    "workflow_run_id": "48896517509",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -44,7 +44,7 @@
     "US",
     "ZA"
   ],
-  "events_indexed": 408,
+  "events_indexed": 405,
   "duplicate_event_groups": 12,
   "adapter_status": {
     "adobe": {
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-10",
-    "feed_generated_at": "2026-12-10T22:28:04.630408+00:00",
+    "calendar_generated_on": "2026-12-11",
+    "feed_generated_at": "2026-12-11T23:17:25.989632+00:00",
     "holidays_library": {
       "version": "0.110",
       "method": "offline rule-based computation at scan time",
@@ -651,17 +651,17 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 6,
-    "30": 65,
+    "7": 3,
+    "30": 62,
     "60": 84,
-    "90": 111,
-    "180": 266,
-    "365": 408
+    "90": 113,
+    "180": 264,
+    "365": 405
   },
   "alerts": [
     {
       "country": "TR",
-      "event_date": "2027-03-10",
+      "event_date": "2027-03-11",
       "local_name": "Ramazan Bayramı",
       "english_name": "Ramazan Bayramı",
       "category": "national_holiday",
@@ -681,31 +681,10 @@
       "catch_up": false
     },
     {
-      "country": "IN",
-      "event_date": "2027-03-10",
-      "local_name": "Id-ul-Fitr",
-      "english_name": "Id-ul-Fitr",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Kolkata",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 90,
-      "threshold_days": 90,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        90
-      ],
-      "catch_up": false
-    },
-    {
       "country": "CN",
-      "event_date": "2027-02-08",
-      "local_name": "春节",
-      "english_name": "春节",
+      "event_date": "2027-02-09",
+      "local_name": "春节（补假）",
+      "english_name": "春节（补假）",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
       "verified_at": "",
@@ -724,7 +703,7 @@
     },
     {
       "country": "SA",
-      "event_date": "2027-03-10",
+      "event_date": "2027-03-11",
       "local_name": "عطلة عيد الفطر",
       "english_name": "عطلة عيد الفطر",
       "category": "national_holiday",
@@ -745,9 +724,9 @@
     },
     {
       "country": "ID",
-      "event_date": "2027-03-10",
-      "local_name": "Hari Raya Idul Fitri",
-      "english_name": "Hari Raya Idul Fitri",
+      "event_date": "2027-03-11",
+      "local_name": "Hari kedua dari Hari Raya Idul Fitri",
+      "english_name": "Hari kedua dari Hari Raya Idul Fitri",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
       "verified_at": "",
@@ -766,9 +745,9 @@
     },
     {
       "country": "IR",
-      "event_date": "2027-03-10",
-      "local_name": "عید سعید فطر (تخمینی)",
-      "english_name": "عید سعید فطر (تخمینی)",
+      "event_date": "2027-03-11",
+      "local_name": "تعطیل به مناسبت عید سعید فطر (تخمینی)",
+      "english_name": "تعطیل به مناسبت عید سعید فطر (تخمینی)",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IR', 2027)",
       "verified_at": "",
@@ -787,9 +766,9 @@
     },
     {
       "country": "AR",
-      "event_date": "2027-02-08",
-      "local_name": "Lunes de Carnaval",
-      "english_name": "Lunes de Carnaval",
+      "event_date": "2027-02-09",
+      "local_name": "Martes de Carnaval",
+      "english_name": "Martes de Carnaval",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('AR', 2027)",
       "verified_at": "",
@@ -808,36 +787,15 @@
     },
     {
       "country": "NG",
-      "event_date": "2027-03-10",
-      "local_name": "Id el Fitr (estimated)",
-      "english_name": "Id el Fitr (estimated)",
-      "category": "national_holiday",
+      "event_date": "2027-03-11",
+      "local_name": "Id el Fitr Holiday (estimated)",
+      "english_name": "Id el Fitr Holiday (estimated)",
+      "category": "religious_cultural",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NG', 2027)",
       "verified_at": "",
       "region": "",
       "timezone": "Africa/Lagos",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 90,
-      "threshold_days": 90,
-      "urgency": "ok",
-      "thresholds_crossed": [
-        90
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "EG",
-      "event_date": "2027-03-10",
-      "local_name": "عيد الفطر المبارك (تقديري)",
-      "english_name": "عيد الفطر المبارك (تقديري)",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('EG', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Africa/Cairo",
-      "cultural_context": "",
+      "cultural_context": "Hindu festival of colors/spring; colored powder, water play, community gathering.",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "N",
       "days_out": 90,
@@ -850,9 +808,9 @@
     },
     {
       "country": "KR",
-      "event_date": "2027-02-08",
-      "local_name": "설날 다음날",
-      "english_name": "설날 다음날",
+      "event_date": "2027-02-09",
+      "local_name": "설날 대체 휴일",
+      "english_name": "설날 대체 휴일",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
       "verified_at": "",
@@ -868,55 +826,13 @@
         60
       ],
       "catch_up": false
-    },
-    {
-      "country": "TH",
-      "event_date": "2027-01-09",
-      "local_name": "วันเด็กแห่งชาติ",
-      "english_name": "วันเด็กแห่งชาติ",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Asia/Bangkok",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
-      "thresholds_crossed": [
-        30
-      ],
-      "catch_up": false
-    },
-    {
-      "country": "NZ",
-      "event_date": "2027-02-08",
-      "local_name": "Waitangi Day (observed)",
-      "english_name": "Waitangi Day (observed)",
-      "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NZ', 2027)",
-      "verified_at": "",
-      "region": "",
-      "timezone": "Pacific/Auckland",
-      "cultural_context": "",
-      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "S",
-      "days_out": 60,
-      "threshold_days": 60,
-      "urgency": "urgent",
-      "thresholds_crossed": [
-        60
-      ],
-      "catch_up": false
     }
   ],
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-10",
-    "previous_scan_date": "2026-12-09",
+    "last_successful_scan_date": "2026-12-11",
+    "previous_scan_date": "2026-12-10",
     "scan_gap_days": 1,
     "events_tracked": 441,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
@@ -5496,54 +5412,6 @@
     {
       "event": {
         "country": "TH",
-        "event_date": "2026-12-10",
-        "local_name": "วันรัฐธรรมนูญ",
-        "english_name": "วันรัฐธรรมนูญ",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Bangkok",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.46,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-10",
-        "buyer_ready_date": "2026-11-19",
-        "submission_deadline": "2026-10-15",
-        "production_deadline": "2026-10-13",
-        "production_start": "2026-09-29",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "TH",
         "event_date": "2026-12-31",
         "local_name": "วันสิ้นปี",
         "english_name": "วันสิ้นปี",
@@ -5732,9 +5600,57 @@
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
       ]
+    },
+    {
+      "event": {
+        "country": "TH",
+        "event_date": "2027-01-01",
+        "local_name": "วันขึ้นปีใหม่",
+        "english_name": "วันขึ้นปีใหม่",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Bangkok",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
     }
   ],
-  "late_opportunities_total": 73,
+  "late_opportunities_total": 70,
   "creative_briefs": [
     {
       "event_country": "US",
