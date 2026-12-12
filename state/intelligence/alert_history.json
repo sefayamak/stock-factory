@@ -1197,7 +1197,8 @@
     "CN:2027-02-10:春节（补假）": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -1212,6 +1213,13 @@
           "date": "2026-11-12",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-12",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -2070,34 +2078,6 @@
       },
       "first_seen": "2026-12-08",
       "missed_reported_on": null,
-      "production_status": "unknown"
-    },
-    "FR:2026-11-11:armistice": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "FR",
-        "english_name": "Armistice",
-        "event_date": "2026-11-11"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
       "production_status": "unknown"
     },
     "FR:2026-12-25:noël": {
@@ -5152,6 +5132,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IR:2027-12-12:ولادت امام علی علیه السلام و روز پدر (تخمینی)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IR",
+        "english_name": "ولادت امام علی علیه السلام و روز پدر (تخمینی)",
+        "event_date": "2027-12-12"
+      },
+      "first_seen": "2026-12-12",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IT:2026-12-08:immacolata concezione": {
       "alerted_thresholds": [
         120,
@@ -5534,7 +5526,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -5550,6 +5543,13 @@
           "date": "2026-11-12",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-12",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -7298,7 +7298,8 @@
     },
     "SA:2027-03-12:عطلة عيد الفطر": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7306,6 +7307,13 @@
           "date": "2026-11-12",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-12",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8164,34 +8172,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "US:2026-11-11:veterans day": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "US",
-        "english_name": "Veterans Day",
-        "event_date": "2026-11-11"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "US:2026-11-26:thanksgiving day": {
       "alerted_thresholds": [
         120,
@@ -8823,7 +8803,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-11",
-  "previous_scan_date": "2026-12-10",
+  "last_successful_scan_date": "2026-12-12",
+  "previous_scan_date": "2026-12-11",
   "schema_version": 1
 }
