@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-13T06:25:54.041737+00:00",
-  "scan_date": "2026-12-13",
+  "generated_at": "2026-12-14T06:38:16.246964+00:00",
+  "scan_date": "2026-12-14",
   "horizon": {
-    "start": "2026-12-13",
-    "end": "2027-12-13",
+    "start": "2026-12-14",
+    "end": "2027-12-14",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "ba4962cf5d05ed9eb28a64e599a2b6d4a6bf2cff",
-    "workflow_run_id": "49076573537",
+    "workflow_run_id": "49228559494",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-13",
-    "feed_generated_at": "2026-12-13T06:25:54.041737+00:00",
+    "calendar_generated_on": "2026-12-14",
+    "feed_generated_at": "2026-12-14T06:38:16.246964+00:00",
     "holidays_library": {
       "version": "0.110",
       "method": "offline rule-based computation at scan time",
@@ -651,53 +651,53 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 1,
+    "7": 3,
     "30": 61,
     "60": 85,
-    "90": 112,
-    "180": 264,
+    "90": 113,
+    "180": 265,
     "365": 404
   },
   "alerts": [
     {
-      "country": "JP",
-      "event_date": "2027-02-11",
-      "local_name": "建国記念の日",
-      "english_name": "建国記念の日",
+      "country": "SA",
+      "event_date": "2027-03-14",
+      "local_name": "عطلة عيد الفطر (يوم تعويضي)",
+      "english_name": "عطلة عيد الفطر (يوم تعويضي)",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('SA', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Asia/Tokyo",
+      "timezone": "Asia/Riyadh",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "N",
-      "days_out": 60,
-      "threshold_days": 60,
-      "urgency": "urgent",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
       "thresholds_crossed": [
-        60
+        90
       ],
       "catch_up": false
     },
     {
-      "country": "IR",
-      "event_date": "2027-02-11",
-      "local_name": "پیروزی انقلاب اسلامی",
-      "english_name": "پیروزی انقلاب اسلامی",
+      "country": "TH",
+      "event_date": "2027-04-13",
+      "local_name": "วันสงกรานต์",
+      "english_name": "วันสงกรานต์",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IR', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Asia/Tehran",
+      "timezone": "Asia/Bangkok",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "N",
-      "days_out": 60,
-      "threshold_days": 60,
-      "urgency": "urgent",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
       "thresholds_crossed": [
-        60
+        120
       ],
       "catch_up": false
     }
@@ -705,10 +705,10 @@
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-13",
-    "previous_scan_date": "2026-12-12",
+    "last_successful_scan_date": "2026-12-14",
+    "previous_scan_date": "2026-12-13",
     "scan_gap_days": 1,
-    "events_tracked": 440,
+    "events_tracked": 439,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
   },
   "missed_opportunities": [],
@@ -767,54 +767,6 @@
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.735 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "CN",
-        "event_date": "2027-02-07",
-        "local_name": "春节",
-        "english_name": "春节",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Shanghai",
-        "cultural_context": "East Asian lunar new year; red lanterns, family reunion dinner, fireworks.",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.7212,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-02-07",
-        "buyer_ready_date": "2027-01-17",
-        "submission_deadline": "2026-12-13",
-        "production_deadline": "2026-12-11",
-        "production_start": "2026-11-27",
-        "status": "compressed"
-      },
-      "factors": {
-        "market_size": 0.9,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 1.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.90 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=1.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.721 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -1060,6 +1012,54 @@
     {
       "event": {
         "country": "IN",
+        "event_date": "2027-03-26",
+        "local_name": "Good Friday",
+        "english_name": "Good Friday",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Kolkata",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6788,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.85,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.85 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.679 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "IN",
         "event_date": "2027-03-06",
         "local_name": "Maha Shivaratri",
         "english_name": "Maha Shivaratri",
@@ -1177,6 +1177,54 @@
         "submission_deadline": "2026-12-17",
         "production_deadline": "2026-12-15",
         "production_start": "2026-12-01",
+        "status": "compressed"
+      },
+      "factors": {
+        "market_size": 0.55,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 1.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.55 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=1.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.672 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "JP",
+        "event_date": "2027-02-23",
+        "local_name": "天皇誕生日",
+        "english_name": "天皇誕生日",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Tokyo",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6718,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-23",
+        "buyer_ready_date": "2027-02-02",
+        "submission_deadline": "2026-12-29",
+        "production_deadline": "2026-12-27",
+        "production_start": "2026-12-13",
         "status": "compressed"
       },
       "factors": {
@@ -1396,54 +1444,6 @@
     {
       "event": {
         "country": "IN",
-        "event_date": "2027-03-26",
-        "local_name": "Good Friday",
-        "english_name": "Good Friday",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Kolkata",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6435,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-26",
-        "buyer_ready_date": "2027-03-05",
-        "submission_deadline": "2027-01-29",
-        "production_deadline": "2027-01-27",
-        "production_start": "2027-01-13",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.85,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.6,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.85 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.644 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "IN",
         "event_date": "2027-04-14",
         "local_name": "Dr. B. R. Ambedkar's Jayanti",
         "english_name": "Dr. B. R. Ambedkar's Jayanti",
@@ -1588,54 +1588,6 @@
     {
       "event": {
         "country": "KR",
-        "event_date": "2027-02-07",
-        "local_name": "설날",
-        "english_name": "설날",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Seoul",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6435,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-02-07",
-        "buyer_ready_date": "2027-01-17",
-        "submission_deadline": "2026-12-13",
-        "production_deadline": "2026-12-11",
-        "production_start": "2026-11-27",
-        "status": "compressed"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 1.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=1.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.644 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "KR",
         "event_date": "2027-02-08",
         "local_name": "설날 다음날",
         "english_name": "설날 다음날",
@@ -1731,15 +1683,15 @@
     },
     {
       "event": {
-        "country": "JP",
-        "event_date": "2027-02-23",
-        "local_name": "天皇誕生日",
-        "english_name": "天皇誕生日",
+        "country": "GB",
+        "event_date": "2027-03-26",
+        "local_name": "Good Friday",
+        "english_name": "Good Friday",
         "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('GB', 2027)",
         "verified_at": "",
         "region": "",
-        "timezone": "Asia/Tokyo",
+        "timezone": "Europe/London",
         "cultural_context": "",
         "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
         "hemisphere": "N"
@@ -1748,11 +1700,59 @@
       "demand_basis": "calendar_predicted_demand",
       "competition_basis": "no_supply_data_available",
       "schedule": {
-        "event_date": "2027-02-23",
-        "buyer_ready_date": "2027-02-02",
-        "submission_deadline": "2026-12-29",
-        "production_deadline": "2026-12-27",
-        "production_start": "2026-12-13",
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.55,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.55 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.636 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "DE",
+        "event_date": "2027-03-26",
+        "local_name": "Karfreitag",
+        "english_name": "Karfreitag",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Europe/Berlin",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6365,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
         "status": "on_time"
       },
       "factors": {
@@ -1913,6 +1913,54 @@
         "market_size: value=0.30 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=1.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.636 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "BR",
+        "event_date": "2027-03-26",
+        "local_name": "Sexta-feira Santa",
+        "english_name": "Sexta-feira Santa",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('BR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "America/Sao_Paulo",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "S"
+      },
+      "total_score": 0.6365,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.55,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.55 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
         "buyer_intent: value=0.70 weight=0.12",
         "cultural_accuracy_risk: value=0.70 weight=0.08",
@@ -2500,6 +2548,54 @@
     {
       "event": {
         "country": "ID",
+        "event_date": "2027-03-26",
+        "local_name": "Wafat Yesus Kristus",
+        "english_name": "Wafat Yesus Kristus",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ID', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Jakarta",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "S"
+      },
+      "total_score": 0.6153,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.4,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.40 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.615 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "ID",
         "event_date": "2027-03-08",
         "local_name": "Hari Suci Nyepi",
         "english_name": "Hari Suci Nyepi",
@@ -2521,6 +2617,54 @@
         "submission_deadline": "2027-01-11",
         "production_deadline": "2027-01-09",
         "production_start": "2026-12-26",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.4,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.40 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.615 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "CA",
+        "event_date": "2027-03-26",
+        "local_name": "Good Friday",
+        "english_name": "Good Friday",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CA', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "America/Toronto",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.6153,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
         "status": "on_time"
       },
       "factors": {
@@ -2835,6 +2979,54 @@
     },
     {
       "event": {
+        "country": "AU",
+        "event_date": "2027-03-26",
+        "local_name": "Good Friday",
+        "english_name": "Good Friday",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('AU', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Australia/Sydney",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "S"
+      },
+      "total_score": 0.6082,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-03-26",
+        "buyer_ready_date": "2027-03-05",
+        "submission_deadline": "2027-01-29",
+        "production_deadline": "2027-01-27",
+        "production_start": "2027-01-13",
+        "status": "on_time"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.8,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.80 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.608 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
         "country": "KR",
         "event_date": "2027-03-01",
         "local_name": "삼일절",
@@ -2883,68 +3075,20 @@
     },
     {
       "event": {
-        "country": "GB",
+        "country": "ES",
         "event_date": "2027-03-26",
-        "local_name": "Good Friday",
-        "english_name": "Good Friday",
+        "local_name": "Viernes Santo",
+        "english_name": "Viernes Santo",
         "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('GB', 2027)",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('ES', 2027)",
         "verified_at": "",
         "region": "",
-        "timezone": "Europe/London",
+        "timezone": "Europe/Madrid",
         "cultural_context": "",
         "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
         "hemisphere": "N"
       },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-26",
-        "buyer_ready_date": "2027-03-05",
-        "submission_deadline": "2027-01-29",
-        "production_deadline": "2027-01-27",
-        "production_start": "2027-01-13",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.6,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "DE",
-        "event_date": "2027-03-26",
-        "local_name": "Karfreitag",
-        "english_name": "Karfreitag",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Berlin",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
+      "total_score": 0.6082,
       "demand_basis": "calendar_predicted_demand",
       "competition_basis": "no_supply_data_available",
       "schedule": {
@@ -2956,103 +3100,7 @@
         "status": "on_time"
       },
       "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.6,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "DE",
-        "event_date": "2027-03-29",
-        "local_name": "Ostermontag",
-        "english_name": "Ostermontag",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Berlin",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-29",
-        "buyer_ready_date": "2027-03-08",
-        "submission_deadline": "2027-02-01",
-        "production_deadline": "2027-01-30",
-        "production_start": "2027-01-16",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.6,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.60 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "SA",
-        "event_date": "2027-03-09",
-        "local_name": "عطلة عيد الفطر",
-        "english_name": "عطلة عيد الفطر",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('SA', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Riyadh",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-09",
-        "buyer_ready_date": "2027-02-16",
-        "submission_deadline": "2027-01-12",
-        "production_deadline": "2027-01-10",
-        "production_start": "2026-12-27",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.3,
+        "market_size": 0.35,
         "demand_evidence": 0.6,
         "seasonal_urgency": 0.8,
         "competition_gap": 0.5,
@@ -3062,7 +3110,7 @@
         "historical_download_performance": "unavailable"
       },
       "explanation": [
-        "market_size: value=0.30 weight=0.12",
+        "market_size: value=0.35 weight=0.12",
         "demand_evidence: value=0.60 weight=0.25",
         "seasonal_urgency: value=0.80 weight=0.15",
         "competition_gap: value=0.50 weight=0.13",
@@ -3070,55 +3118,7 @@
         "cultural_accuracy_risk: value=0.70 weight=0.08",
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "SA",
-        "event_date": "2027-03-10",
-        "local_name": "عطلة عيد الفطر",
-        "english_name": "عطلة عيد الفطر",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('SA', 2027)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Riyadh",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.6012,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2027-03-10",
-        "buyer_ready_date": "2027-02-17",
-        "submission_deadline": "2027-01-13",
-        "production_deadline": "2027-01-11",
-        "production_start": "2026-12-28",
-        "status": "on_time"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.8,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.80 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.601 (demand basis: calendar_predicted_demand)"
+        "TOTAL = 0.608 (demand basis: calendar_predicted_demand)"
       ]
     }
   ],
@@ -3387,6 +3387,54 @@
         "submission_deadline": "2026-12-12",
         "production_deadline": "2026-12-10",
         "production_start": "2026-11-26",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.9,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.90 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.545 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "CN",
+        "event_date": "2027-02-07",
+        "local_name": "春节",
+        "english_name": "春节",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Shanghai",
+        "cultural_context": "East Asian lunar new year; red lanterns, family reunion dinner, fireworks.",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.5447,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-07",
+        "buyer_ready_date": "2027-01-17",
+        "submission_deadline": "2026-12-13",
+        "production_deadline": "2026-12-11",
+        "production_start": "2026-11-27",
         "status": "late"
       },
       "factors": {
@@ -5094,6 +5142,54 @@
     {
       "event": {
         "country": "KR",
+        "event_date": "2027-02-07",
+        "local_name": "설날",
+        "english_name": "설날",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Seoul",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-07",
+        "buyer_ready_date": "2027-01-17",
+        "submission_deadline": "2026-12-13",
+        "production_deadline": "2026-12-11",
+        "production_start": "2026-11-27",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "KR",
         "event_date": "2027-02-06",
         "local_name": "설날 전날",
         "english_name": "설날 전날",
@@ -5426,105 +5522,9 @@
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
       ]
-    },
-    {
-      "event": {
-        "country": "NG",
-        "event_date": "2026-12-28",
-        "local_name": "Boxing Day (observed)",
-        "english_name": "Boxing Day (observed)",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('NG', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Africa/Lagos",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.46,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-28",
-        "buyer_ready_date": "2026-12-07",
-        "submission_deadline": "2026-11-02",
-        "production_deadline": "2026-10-31",
-        "production_start": "2026-10-17",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "TH",
-        "event_date": "2026-12-31",
-        "local_name": "วันสิ้นปี",
-        "english_name": "วันสิ้นปี",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.110) country_holidays('TH', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Bangkok",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.46,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-31",
-        "buyer_ready_date": "2026-12-10",
-        "submission_deadline": "2026-11-05",
-        "production_deadline": "2026-11-03",
-        "production_start": "2026-10-20",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
-      ]
     }
   ],
-  "late_opportunities_total": 73,
+  "late_opportunities_total": 75,
   "creative_briefs": [
     {
       "event_country": "US",
@@ -5577,56 +5577,6 @@
       ],
       "target_platform": "adobe_and_magnific",
       "opportunity_score": 0.7353,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "CN",
-      "event_name": "春节",
-      "event_date": "2027-02-07",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.72/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
-      "buyer_ready_date": "2027-01-17",
-      "submission_deadline": "2026-12-13",
-      "production_start": "2026-11-27",
-      "production_deadline": "2026-12-11",
-      "schedule_status": "compressed",
-      "creative_concept": "Documentary-style photograph capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "春节 themed photograph",
-      "keywords": [
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.7212,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "CN",
-      "event_name": "春节",
-      "event_date": "2027-02-07",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.72/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('CN', 2027)",
-      "buyer_ready_date": "2027-01-17",
-      "submission_deadline": "2026-12-13",
-      "production_start": "2026-11-27",
-      "production_deadline": "2026-12-11",
-      "schedule_status": "compressed",
-      "creative_concept": "Flat/vector illustration capturing: East Asian lunar new year; red lanterns, family reunion dinner, fireworks. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "春节 themed vector illustration",
-      "keywords": [
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.7212,
       "production_pipeline_status": "planned_blocked",
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
@@ -5894,6 +5844,60 @@
     },
     {
       "event_country": "IN",
+      "event_name": "Good Friday",
+      "event_date": "2027-03-26",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.68/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
+      "schedule_status": "on_time",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around Good Friday. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Good Friday themed photograph",
+      "keywords": [
+        "good",
+        "friday",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6788,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "IN",
+      "event_name": "Good Friday",
+      "event_date": "2027-03-26",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.68/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
+      "schedule_status": "on_time",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around Good Friday. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Good Friday themed vector illustration",
+      "keywords": [
+        "good",
+        "friday",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6788,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
+      "event_country": "IN",
       "event_name": "Maha Shivaratri",
       "event_date": "2027-03-06",
       "format": "PHOTO_JPG",
@@ -6043,6 +6047,58 @@
       "title": "建国記念の日 themed vector illustration",
       "keywords": [
         "建国記念の日",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6718,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
+      "event_country": "JP",
+      "event_name": "天皇誕生日",
+      "event_date": "2027-02-23",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.67/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
+      "buyer_ready_date": "2027-02-02",
+      "submission_deadline": "2026-12-29",
+      "production_start": "2026-12-13",
+      "production_deadline": "2026-12-27",
+      "schedule_status": "compressed",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around 天皇誕生日. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "天皇誕生日 themed photograph",
+      "keywords": [
+        "天皇誕生日",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6718,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "JP",
+      "event_name": "天皇誕生日",
+      "event_date": "2027-02-23",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.67/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
+      "buyer_ready_date": "2027-02-02",
+      "submission_deadline": "2026-12-29",
+      "production_start": "2026-12-13",
+      "production_deadline": "2026-12-27",
+      "schedule_status": "compressed",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around 天皇誕生日. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "天皇誕生日 themed vector illustration",
+      "keywords": [
+        "天皇誕生日",
         "national holiday"
       ],
       "target_platform": "adobe_and_magnific",
@@ -6266,60 +6322,6 @@
     },
     {
       "event_country": "IN",
-      "event_name": "Good Friday",
-      "event_date": "2027-03-26",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-      "buyer_ready_date": "2027-03-05",
-      "submission_deadline": "2027-01-29",
-      "production_start": "2027-01-13",
-      "production_deadline": "2027-01-27",
-      "schedule_status": "on_time",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around Good Friday. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Good Friday themed photograph",
-      "keywords": [
-        "good",
-        "friday",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6435,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "IN",
-      "event_name": "Good Friday",
-      "event_date": "2027-03-26",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('IN', 2027)",
-      "buyer_ready_date": "2027-03-05",
-      "submission_deadline": "2027-01-29",
-      "production_start": "2027-01-13",
-      "production_deadline": "2027-01-27",
-      "schedule_status": "on_time",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around Good Friday. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "Good Friday themed vector illustration",
-      "keywords": [
-        "good",
-        "friday",
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6435,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "IN",
       "event_name": "Dr. B. R. Ambedkar's Jayanti",
       "event_date": "2027-04-14",
       "format": "PHOTO_JPG",
@@ -6484,56 +6486,6 @@
     },
     {
       "event_country": "KR",
-      "event_name": "설날",
-      "event_date": "2027-02-07",
-      "format": "PHOTO_JPG",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
-      "buyer_ready_date": "2027-01-17",
-      "submission_deadline": "2026-12-13",
-      "production_start": "2026-11-27",
-      "production_deadline": "2026-12-11",
-      "schedule_status": "compressed",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around 설날. Natural light, authentic unposed moment, no readable text/logos.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "설날 themed photograph",
-      "keywords": [
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6435,
-      "production_pipeline_status": "active",
-      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
-    },
-    {
-      "event_country": "KR",
-      "event_name": "설날",
-      "event_date": "2027-02-07",
-      "format": "VECTOR_EPS",
-      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('KR', 2027)",
-      "buyer_ready_date": "2027-01-17",
-      "submission_deadline": "2026-12-13",
-      "production_start": "2026-11-27",
-      "production_deadline": "2026-12-11",
-      "schedule_status": "compressed",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around 설날. Clean editable paths, no raster embeds, no live-traced photo.",
-      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
-      "quantity_recommendation": 6,
-      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "설날 themed vector illustration",
-      "keywords": [
-        "national holiday"
-      ],
-      "target_platform": "adobe_and_magnific",
-      "opportunity_score": 0.6435,
-      "production_pipeline_status": "planned_blocked",
-      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
-    },
-    {
-      "event_country": "KR",
       "event_name": "설날 다음날",
       "event_date": "2027-02-08",
       "format": "PHOTO_JPG",
@@ -6635,24 +6587,25 @@
       "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
     },
     {
-      "event_country": "JP",
-      "event_name": "天皇誕生日",
-      "event_date": "2027-02-23",
+      "event_country": "GB",
+      "event_name": "Good Friday",
+      "event_date": "2027-03-26",
       "format": "PHOTO_JPG",
       "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
-      "buyer_ready_date": "2027-02-02",
-      "submission_deadline": "2026-12-29",
-      "production_start": "2026-12-13",
-      "production_deadline": "2026-12-27",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('GB', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
       "schedule_status": "on_time",
-      "creative_concept": "Documentary-style photograph capturing: Scene built around 天皇誕生日. Natural light, authentic unposed moment, no readable text/logos.",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around Good Friday. Natural light, authentic unposed moment, no readable text/logos.",
       "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
       "quantity_recommendation": 6,
       "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "天皇誕生日 themed photograph",
+      "title": "Good Friday themed photograph",
       "keywords": [
-        "天皇誕生日",
+        "good",
+        "friday",
         "national holiday"
       ],
       "target_platform": "adobe_and_magnific",
@@ -6661,24 +6614,77 @@
       "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
     },
     {
-      "event_country": "JP",
-      "event_name": "天皇誕生日",
-      "event_date": "2027-02-23",
+      "event_country": "GB",
+      "event_name": "Good Friday",
+      "event_date": "2027-03-26",
       "format": "VECTOR_EPS",
       "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
-      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('JP', 2027)",
-      "buyer_ready_date": "2027-02-02",
-      "submission_deadline": "2026-12-29",
-      "production_start": "2026-12-13",
-      "production_deadline": "2026-12-27",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('GB', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
       "schedule_status": "on_time",
-      "creative_concept": "Flat/vector illustration capturing: Scene built around 天皇誕生日. Clean editable paths, no raster embeds, no live-traced photo.",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around Good Friday. Clean editable paths, no raster embeds, no live-traced photo.",
       "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
       "quantity_recommendation": 6,
       "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
-      "title": "天皇誕生日 themed vector illustration",
+      "title": "Good Friday themed vector illustration",
       "keywords": [
-        "天皇誕生日",
+        "good",
+        "friday",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6365,
+      "production_pipeline_status": "planned_blocked",
+      "production_pipeline_note": "planning only: no pipeline consumes VECTOR_EPS briefs; creative vector generation is blocked (procedural icons/patterns only)"
+    },
+    {
+      "event_country": "DE",
+      "event_name": "Karfreitag",
+      "event_date": "2027-03-26",
+      "format": "PHOTO_JPG",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
+      "schedule_status": "on_time",
+      "creative_concept": "Documentary-style photograph capturing: Scene built around Karfreitag. Natural light, authentic unposed moment, no readable text/logos.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Karfreitag themed photograph",
+      "keywords": [
+        "karfreitag",
+        "national holiday"
+      ],
+      "target_platform": "adobe_and_magnific",
+      "opportunity_score": 0.6365,
+      "production_pipeline_status": "active",
+      "production_pipeline_note": "consumed by trends.py -> photo generation pipeline"
+    },
+    {
+      "event_country": "DE",
+      "event_name": "Karfreitag",
+      "event_date": "2027-03-26",
+      "format": "VECTOR_EPS",
+      "demand_evidence": "calendar_predicted_demand (score 0.64/1.0, see factors)",
+      "demand_source": "holidays library (python \"holidays\" package 0.110) country_holidays('DE', 2027)",
+      "buyer_ready_date": "2027-03-05",
+      "submission_deadline": "2027-01-29",
+      "production_start": "2027-01-13",
+      "production_deadline": "2027-01-27",
+      "schedule_status": "on_time",
+      "creative_concept": "Flat/vector illustration capturing: Scene built around Karfreitag. Clean editable paths, no raster embeds, no live-traced photo.",
+      "differentiation_strategy": "Specific, culturally-accurate scene (named local custom/detail) rather than a generic/stock-looking holiday scene; avoid duplicating the static topic bank.",
+      "quantity_recommendation": 6,
+      "qc_ip_risk_notes": "Standard IP/QC checklist applies (no logos/text/brand references).",
+      "title": "Karfreitag themed vector illustration",
+      "keywords": [
+        "karfreitag",
         "national holiday"
       ],
       "target_platform": "adobe_and_magnific",

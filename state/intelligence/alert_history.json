@@ -4558,34 +4558,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "IR:2026-11-13:شهادت حضرت فاطمه زهرا سلام الله علیها": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "IR",
-        "english_name": "شهادت حضرت فاطمه زهرا سلام الله علیها",
-        "event_date": "2026-11-13"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "IR:2026-12-23:ولادت امام علی علیه السلام و روز پدر": {
       "alerted_thresholds": [
         120,
@@ -7344,7 +7316,8 @@
     },
     "SA:2027-03-14:عطلة عيد الفطر (يوم تعويضي)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7352,6 +7325,13 @@
           "date": "2026-11-14",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-14",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7729,8 +7709,18 @@
       "production_status": "unknown"
     },
     "TH:2027-04-13:วันสงกรานต์": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-14",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TH",
         "english_name": "วันสงกรานต์",
@@ -8819,7 +8809,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-13",
-  "previous_scan_date": "2026-12-12",
+  "last_successful_scan_date": "2026-12-14",
+  "previous_scan_date": "2026-12-13",
   "schema_version": 1
 }
