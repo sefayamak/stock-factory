@@ -4379,8 +4379,18 @@
       "production_status": "unknown"
     },
     "IN:2027-04-14:dr. b. r. ambedkar's jayanti": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-15",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IN",
         "english_name": "Dr. B. R. Ambedkar's Jayanti",
@@ -6358,7 +6368,8 @@
     },
     "MX:2027-03-15:natalicio de benito juárez": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -6366,6 +6377,13 @@
           "date": "2026-11-15",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-15",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7731,8 +7749,18 @@
       "production_status": "unknown"
     },
     "TH:2027-04-14:วันสงกรานต์": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-15",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TH",
         "english_name": "วันสงกรานต์",
@@ -8809,7 +8837,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-14",
-  "previous_scan_date": "2026-12-13",
+  "last_successful_scan_date": "2026-12-15",
+  "previous_scan_date": "2026-12-14",
   "schema_version": 1
 }
