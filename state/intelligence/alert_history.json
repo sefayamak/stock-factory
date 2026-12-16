@@ -626,34 +626,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "BR:2026-11-15:proclamação da república": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "BR",
-        "english_name": "Proclamação da República",
-        "event_date": "2026-11-15"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "BR:2026-11-20:dia nacional de zumbi e da consciência negra": {
       "alerted_thresholds": [
         120,
@@ -1232,6 +1204,58 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "CN:2027-02-11:休息日（由 2027-01-31 调休）": {
+      "alerted_thresholds": [
+        120,
+        90,
+        60
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-16",
+          "thresholds": [
+            120,
+            90,
+            60
+          ]
+        }
+      ],
+      "event": {
+        "country": "CN",
+        "english_name": "休息日（由 2027-01-31 调休）",
+        "event_date": "2027-02-11"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": "2026-12-16",
+      "production_status": "unknown"
+    },
+    "CN:2027-02-12:休息日（由 2027-02-14 调休）": {
+      "alerted_thresholds": [
+        120,
+        90,
+        60
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-16",
+          "thresholds": [
+            120,
+            90,
+            60
+          ]
+        }
+      ],
+      "event": {
+        "country": "CN",
+        "english_name": "休息日（由 2027-02-14 调休）",
+        "event_date": "2027-02-12"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": "2026-12-16",
+      "production_status": "unknown"
+    },
     "CN:2027-04-05:清明节": {
       "alerted_thresholds": [
         120
@@ -1299,6 +1323,18 @@
         "event_date": "2027-05-04"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CN:2027-05-05:休息日（由 2027-05-08 调休）": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CN",
+        "english_name": "休息日（由 2027-05-08 调休）",
+        "event_date": "2027-05-05"
+      },
+      "first_seen": "2026-12-16",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1383,6 +1419,30 @@
         "event_date": "2027-10-05"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CN:2027-10-06:休息日（由 2027-09-26 调休）": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CN",
+        "english_name": "休息日（由 2027-09-26 调休）",
+        "event_date": "2027-10-06"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CN:2027-10-07:休息日（由 2027-10-09 调休）": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CN",
+        "english_name": "休息日（由 2027-10-09 调休）",
+        "event_date": "2027-10-07"
+      },
+      "first_seen": "2026-12-16",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -4356,6 +4416,28 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IN:2027-03-23:holi": {
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-16",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
+      "event": {
+        "country": "IN",
+        "english_name": "Holi",
+        "event_date": "2027-03-23"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2027-03-26:good friday": {
       "alerted_thresholds": [
         120
@@ -4401,8 +4483,18 @@
       "production_status": "unknown"
     },
     "IN:2027-04-15:ram navami": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-16",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IN",
         "english_name": "Ram Navami",
@@ -4421,6 +4513,18 @@
         "event_date": "2027-04-18"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IN:2027-04-19:mahavir jayanti": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IN",
+        "english_name": "Mahavir Jayanti",
+        "event_date": "2027-04-19"
+      },
+      "first_seen": "2026-12-16",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -7536,6 +7640,34 @@
       "missed_reported_on": "2026-11-04",
       "production_status": "unknown"
     },
+    "TH:2026-12-16:วันพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง": {
+      "alerted_thresholds": [
+        120,
+        90,
+        60,
+        30
+      ],
+      "alerts": [
+        {
+          "catch_up": true,
+          "date": "2026-12-16",
+          "thresholds": [
+            120,
+            90,
+            60,
+            30
+          ]
+        }
+      ],
+      "event": {
+        "country": "TH",
+        "english_name": "วันพระราชพิธีถวายพระเพลิงพระบรมศพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง",
+        "event_date": "2026-12-16"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": "2026-12-16",
+      "production_status": "unknown"
+    },
     "TH:2026-12-31:วันสิ้นปี": {
       "alerted_thresholds": [
         120,
@@ -7771,8 +7903,18 @@
       "production_status": "unknown"
     },
     "TH:2027-04-15:วันสงกรานต์": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-16",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TH",
         "english_name": "วันสงกรานต์",
@@ -7887,6 +8029,18 @@
         "event_date": "2027-07-28"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "TH:2027-08-12:วันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง; วันแม่แห่งชาติ": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TH",
+        "english_name": "วันคล้ายวันพระราชสมภพสมเด็จพระนางเจ้าสิริกิติ์ พระบรมราชินีนาถ พระบรมราชชนนีพันปีหลวง; วันแม่แห่งชาติ",
+        "event_date": "2027-08-12"
+      },
+      "first_seen": "2026-12-16",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -8835,9 +8989,21 @@
       "first_seen": "2026-11-04",
       "missed_reported_on": null,
       "production_status": "unknown"
+    },
+    "ZA:2027-12-16:day of reconciliation": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ZA",
+        "english_name": "Day of Reconciliation",
+        "event_date": "2027-12-16"
+      },
+      "first_seen": "2026-12-16",
+      "missed_reported_on": null,
+      "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-15",
-  "previous_scan_date": "2026-12-14",
+  "last_successful_scan_date": "2026-12-16",
+  "previous_scan_date": "2026-12-15",
   "schema_version": 1
 }
