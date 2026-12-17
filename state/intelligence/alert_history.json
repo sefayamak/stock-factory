@@ -6342,34 +6342,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "MX:2026-11-16:día de la revolución": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "MX",
-        "english_name": "Día de la Revolución",
-        "event_date": "2026-11-16"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "MX:2026-12-25:navidad": {
       "alerted_thresholds": [
         120,
@@ -8547,7 +8519,8 @@
     "US:2027-02-15:washington's birthday": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -8562,6 +8535,13 @@
           "date": "2026-11-17",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-17",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -9003,7 +8983,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-16",
-  "previous_scan_date": "2026-12-15",
+  "last_successful_scan_date": "2026-12-17",
+  "previous_scan_date": "2026-12-16",
   "schema_version": 1
 }
