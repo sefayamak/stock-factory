@@ -8488,7 +8488,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -8504,6 +8505,13 @@
           "date": "2026-11-19",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-19",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -8983,7 +8991,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-18",
-  "previous_scan_date": "2026-12-17",
+  "last_successful_scan_date": "2026-12-19",
+  "previous_scan_date": "2026-12-18",
   "schema_version": 1
 }
