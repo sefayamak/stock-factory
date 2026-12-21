@@ -626,34 +626,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "BR:2026-11-20:dia nacional de zumbi e da consciência negra": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "BR",
-        "english_name": "Dia Nacional de Zumbi e da Consciência Negra",
-        "event_date": "2026-11-20"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "BR:2026-12-25:natal": {
       "alerted_thresholds": [
         120,
@@ -2850,7 +2822,8 @@
     },
     "GLOBAL:2027-03-21:international day of forests": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2858,6 +2831,13 @@
           "date": "2026-11-21",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-21",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4944,7 +4924,8 @@
     },
     "IR:2027-03-21:جشن نوروز": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4952,6 +4933,13 @@
           "date": "2026-11-21",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-21",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5740,7 +5728,8 @@
     },
     "JP:2027-03-21:春分の日": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5748,6 +5737,13 @@
           "date": "2026-11-21",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-21",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8846,7 +8842,8 @@
     },
     "ZA:2027-03-21:human rights day": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -8854,6 +8851,13 @@
           "date": "2026-11-21",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-21",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -9005,7 +9009,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-20",
-  "previous_scan_date": "2026-12-19",
+  "last_successful_scan_date": "2026-12-21",
+  "previous_scan_date": "2026-12-20",
   "schema_version": 1
 }
