@@ -717,8 +717,18 @@
       "production_status": "unknown"
     },
     "BR:2027-04-21:tiradentes": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "BR",
         "english_name": "Tiradentes",
@@ -2673,7 +2683,8 @@
     "GLOBAL:2027-02-20:world day of social justice": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -2688,6 +2699,13 @@
           "date": "2026-11-22",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -2852,7 +2870,8 @@
     },
     "GLOBAL:2027-03-22:world water day": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2860,6 +2879,13 @@
           "date": "2026-11-22",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -3155,6 +3181,30 @@
         "event_date": "2027-12-10"
       },
       "first_seen": "2026-12-10",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "GLOBAL:2027-12-22:december solstice -- start of summer (southern hemisphere)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GLOBAL",
+        "english_name": "December solstice -- start of summer (Southern Hemisphere)",
+        "event_date": "2027-12-22"
+      },
+      "first_seen": "2026-12-22",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "GLOBAL:2027-12-22:december solstice -- start of winter (northern hemisphere)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GLOBAL",
+        "english_name": "December solstice -- start of winter (Northern Hemisphere)",
+        "event_date": "2027-12-22"
+      },
+      "first_seen": "2026-12-22",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -3864,7 +3914,8 @@
     },
     "IL:2027-03-22:תענית אסתר": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -3872,6 +3923,13 @@
           "date": "2026-11-22",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4954,7 +5012,8 @@
     },
     "IR:2027-03-22:عیدنوروز": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4962,6 +5021,13 @@
           "date": "2026-11-22",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5758,7 +5824,8 @@
     },
     "JP:2027-03-22:振替休日": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5766,6 +5833,13 @@
           "date": "2026-11-22",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -8872,7 +8946,8 @@
     },
     "ZA:2027-03-22:human rights day (observed)": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -8880,6 +8955,13 @@
           "date": "2026-11-22",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-22",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -9009,7 +9091,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-21",
-  "previous_scan_date": "2026-12-20",
+  "last_successful_scan_date": "2026-12-22",
+  "previous_scan_date": "2026-12-21",
   "schema_version": 1
 }
