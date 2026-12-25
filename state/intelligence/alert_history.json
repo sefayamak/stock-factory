@@ -244,7 +244,8 @@
     },
     "AR:2027-03-25:jueves santo": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -252,6 +253,13 @@
           "date": "2026-11-25",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-25",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -413,6 +421,18 @@
         "event_date": "2027-12-08"
       },
       "first_seen": "2026-12-08",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "AR:2027-12-25:navidad": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AR",
+        "english_name": "Navidad",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -606,6 +626,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "AU:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AU",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "BR:2026-12-25:natal": {
       "alerted_thresholds": [
         120,
@@ -790,6 +822,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "BR:2027-12-25:natal": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "BR",
+        "english_name": "Natal",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "CA:2026-12-25:christmas day": {
       "alerted_thresholds": [
         120,
@@ -901,6 +945,18 @@
         "event_date": "2027-09-06"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CA:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CA",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1602,6 +1658,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "DE:2027-12-25:erster weihnachtstag": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "DE",
+        "english_name": "Erster Weihnachtstag",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "EG:2027-01-07:عيد الميلاد المجيد": {
       "alerted_thresholds": [
         120,
@@ -2102,6 +2170,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "ES:2027-12-25:natividad del señor": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ES",
+        "english_name": "Natividad del Señor",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "FR:2026-12-25:noël": {
       "alerted_thresholds": [
         120,
@@ -2288,6 +2368,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "FR:2027-12-25:noël": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "FR",
+        "english_name": "Noël",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "GB:2026-12-25:christmas day": {
       "alerted_thresholds": [
         120,
@@ -2470,6 +2562,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "GB:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GB",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "GLOBAL:2026-11-25:international day for the elimination of violence against women": {
       "alerted_thresholds": [
         120,
@@ -2632,7 +2736,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -2648,6 +2753,13 @@
           "date": "2026-11-25",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-25",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -3630,6 +3742,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "ID:2027-12-25:hari raya natal": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ID",
+        "english_name": "Hari Raya Natal",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IL:2026-12-05:חנוכה": {
       "alerted_thresholds": [
         120,
@@ -4007,8 +4131,18 @@
       "production_status": "unknown"
     },
     "IL:2027-04-24:חול המועד פסח": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-25",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IL",
         "english_name": "חול המועד פסח",
@@ -4270,32 +4404,16 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "IN:2026-11-24:guru nanak's jayanti": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
+    "IL:2027-12-25:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
       "event": {
-        "country": "IN",
-        "english_name": "Guru Nanak's Jayanti",
-        "event_date": "2026-11-24"
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2027-12-25"
       },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
       "production_status": "unknown"
     },
     "IN:2026-12-25:christmas": {
@@ -4742,6 +4860,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IN:2027-12-25:christmas": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IN",
+        "english_name": "Christmas",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IR:2026-12-23:ولادت امام علی علیه السلام و روز پدر": {
       "alerted_thresholds": [
         120,
@@ -4820,7 +4950,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -4836,6 +4967,13 @@
           "date": "2026-11-25",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-25",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -5664,6 +5802,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IT:2027-12-25:natale": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IT",
+        "english_name": "Natale",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "JP:2027-01-01:元日": {
       "alerted_thresholds": [
         120,
@@ -5779,7 +5929,8 @@
     "JP:2027-02-23:天皇誕生日": {
       "alerted_thresholds": [
         120,
-        90
+        90,
+        60
       ],
       "alerts": [
         {
@@ -5794,6 +5945,13 @@
           "date": "2026-11-25",
           "thresholds": [
             90
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-25",
+          "thresholds": [
+            60
           ]
         }
       ],
@@ -6440,6 +6598,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "KR:2027-12-25:기독탄신일": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "KR",
+        "english_name": "기독탄신일",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "MX:2026-12-25:navidad": {
       "alerted_thresholds": [
         120,
@@ -6603,6 +6773,18 @@
         "event_date": "2027-11-15"
       },
       "first_seen": "2026-11-15",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "MX:2027-12-25:navidad": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "MX",
+        "english_name": "Navidad",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -6963,6 +7145,18 @@
         "event_date": "2027-10-01"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NG:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NG",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -7353,6 +7547,18 @@
         "event_date": "2027-10-25"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NZ:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NZ",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -8838,6 +9044,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "US:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "US",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ZA:2026-12-16:day of reconciliation": {
       "alerted_thresholds": [
         120,
@@ -9149,9 +9367,21 @@
       "first_seen": "2026-12-16",
       "missed_reported_on": null,
       "production_status": "unknown"
+    },
+    "ZA:2027-12-25:christmas day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ZA",
+        "english_name": "Christmas Day",
+        "event_date": "2027-12-25"
+      },
+      "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-24",
-  "previous_scan_date": "2026-12-23",
+  "last_successful_scan_date": "2026-12-25",
+  "previous_scan_date": "2026-12-24",
   "schema_version": 1
 }
