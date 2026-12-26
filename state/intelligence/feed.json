@@ -1,10 +1,10 @@
 {
   "schema_version": 4,
-  "generated_at": "2026-12-25T06:21:45.870180+00:00",
-  "scan_date": "2026-12-25",
+  "generated_at": "2026-12-26T06:19:37.798696+00:00",
+  "scan_date": "2026-12-26",
   "horizon": {
-    "start": "2026-12-25",
-    "end": "2027-12-25",
+    "start": "2026-12-26",
+    "end": "2027-12-26",
     "days": 365,
     "calendar_years_generated": [
       2026,
@@ -14,7 +14,7 @@
   "provenance": {
     "generator": "stock_factory.trend_intelligence.scan",
     "git_sha": "02e971337894902adba4a6892947d6a3df45766a",
-    "workflow_run_id": "51738761783",
+    "workflow_run_id": "51908306169",
     "workflow": "Stock Factory - global trend intelligence scan"
   },
   "countries_covered": [
@@ -44,8 +44,8 @@
     "US",
     "ZA"
   ],
-  "events_indexed": 427,
-  "duplicate_event_groups": 14,
+  "events_indexed": 420,
+  "duplicate_event_groups": 13,
   "adapter_status": {
     "adobe": {
       "adapter": "adobe_stock_search_api",
@@ -629,8 +629,8 @@
     "note": "25 countries out of 501 the holidays library supports (and ~195 countries worldwide); plus GLOBAL UN observances and astronomical seasons."
   },
   "source_verification": {
-    "calendar_generated_on": "2026-12-25",
-    "feed_generated_at": "2026-12-25T06:21:45.870180+00:00",
+    "calendar_generated_on": "2026-12-26",
+    "feed_generated_at": "2026-12-26T06:19:37.798696+00:00",
     "holidays_library": {
       "version": "0.111",
       "method": "offline rule-based computation at scan time",
@@ -651,38 +651,101 @@
     "trend_adapters": "see adapter_status.<platform>.last_fetched_at / latest_observation_date"
   },
   "window_counts": {
-    "7": 48,
-    "30": 60,
-    "60": 89,
-    "90": 131,
-    "180": 276,
-    "365": 427
+    "7": 32,
+    "30": 43,
+    "60": 72,
+    "90": 126,
+    "180": 259,
+    "365": 420
   },
   "alerts": [
     {
-      "country": "JP",
-      "event_date": "2027-02-23",
-      "local_name": "天皇誕生日",
-      "english_name": "天皇誕生日",
+      "country": "GB",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('JP', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('GB', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Asia/Tokyo",
+      "timezone": "Europe/London",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
       "hemisphere": "N",
-      "days_out": 60,
-      "threshold_days": 60,
-      "urgency": "urgent",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
       "thresholds_crossed": [
-        60
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "DE",
+      "event_date": "2027-03-26",
+      "local_name": "Karfreitag",
+      "english_name": "Karfreitag",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('DE', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Europe/Berlin",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "IN",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IN', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Asia/Kolkata",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "ID",
+      "event_date": "2027-03-26",
+      "local_name": "Wafat Yesus Kristus",
+      "english_name": "Wafat Yesus Kristus",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ID', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Asia/Jakarta",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
       ],
       "catch_up": false
     },
     {
       "country": "IL",
-      "event_date": "2027-04-24",
+      "event_date": "2027-04-25",
       "local_name": "חול המועד פסח",
       "english_name": "חול המועד פסח",
       "category": "national_holiday",
@@ -702,31 +765,94 @@
       "catch_up": false
     },
     {
-      "country": "IR",
-      "event_date": "2027-01-24",
-      "local_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان (تخمینی)",
-      "english_name": "ولادت حضرت قائم عجل الله تعالی فرجه و جشن نیمه شعبان (تخمینی)",
+      "country": "BR",
+      "event_date": "2027-03-26",
+      "local_name": "Sexta-feira Santa",
+      "english_name": "Sexta-feira Santa",
       "category": "national_holiday",
-      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IR', 2027)",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('BR', 2027)",
       "verified_at": "",
       "region": "",
-      "timezone": "Asia/Tehran",
+      "timezone": "America/Sao_Paulo",
       "cultural_context": "",
       "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-      "hemisphere": "N",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
+      "hemisphere": "S",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
       "thresholds_crossed": [
-        30
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "AU",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('AU', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Australia/Sydney",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "AU",
+      "event_date": "2027-04-25",
+      "local_name": "ANZAC Day",
+      "english_name": "ANZAC Day",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('AU', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Australia/Sydney",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        120
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "ZA",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ZA', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Africa/Johannesburg",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
       ],
       "catch_up": false
     },
     {
       "country": "AR",
-      "event_date": "2027-03-25",
-      "local_name": "Jueves Santo",
-      "english_name": "Jueves Santo",
+      "event_date": "2027-03-26",
+      "local_name": "Viernes Santo",
+      "english_name": "Viernes Santo",
       "category": "national_holiday",
       "source": "holidays library (python \"holidays\" package 0.111) country_holidays('AR', 2027)",
       "verified_at": "",
@@ -744,23 +870,128 @@
       "catch_up": false
     },
     {
-      "country": "GLOBAL",
-      "event_date": "2027-01-24",
-      "local_name": "International Day of Education",
-      "english_name": "International Day of Education",
-      "category": "un_observance",
-      "source": "UN International Days (fixed annual date), https://www.un.org/en/observances/list-days-weeks",
-      "verified_at": "2026-11-04",
+      "country": "CA",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('CA', 2027)",
+      "verified_at": "",
       "region": "",
-      "timezone": "",
-      "cultural_context": "Globally observed; framing should avoid country-specific assumptions.",
-      "commercial_relevance": "Education, learning, classroom/study imagery.",
-      "hemisphere": "",
-      "days_out": 30,
-      "threshold_days": 30,
-      "urgency": "late",
+      "timezone": "America/Toronto",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
       "thresholds_crossed": [
-        30
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "NG",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NG', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Africa/Lagos",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "NZ",
+      "event_date": "2027-04-25",
+      "local_name": "Anzac Day",
+      "english_name": "Anzac Day",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NZ', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Pacific/Auckland",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        120
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "NZ",
+      "event_date": "2027-03-26",
+      "local_name": "Good Friday",
+      "english_name": "Good Friday",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NZ', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Pacific/Auckland",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "S",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "ES",
+      "event_date": "2027-03-26",
+      "local_name": "Viernes Santo",
+      "english_name": "Viernes Santo",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ES', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Europe/Madrid",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 90,
+      "threshold_days": 90,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        90
+      ],
+      "catch_up": false
+    },
+    {
+      "country": "IT",
+      "event_date": "2027-04-25",
+      "local_name": "Anniversario della Liberazione",
+      "english_name": "Anniversario della Liberazione",
+      "category": "national_holiday",
+      "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IT', 2027)",
+      "verified_at": "",
+      "region": "",
+      "timezone": "Europe/Rome",
+      "cultural_context": "",
+      "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+      "hemisphere": "N",
+      "days_out": 120,
+      "threshold_days": 120,
+      "urgency": "ok",
+      "thresholds_crossed": [
+        120
       ],
       "catch_up": false
     }
@@ -768,10 +999,10 @@
   "alert_state": {
     "history_file": "state/intelligence/alert_history.json",
     "history_load_status": "loaded",
-    "last_successful_scan_date": "2026-12-25",
-    "previous_scan_date": "2026-12-24",
+    "last_successful_scan_date": "2026-12-26",
+    "previous_scan_date": "2026-12-25",
     "scan_gap_days": 1,
-    "events_tracked": 463,
+    "events_tracked": 472,
     "production_status_source": "none wired -- every event reports production_status=\"unknown\" unless alert_history.set_production_status() recorded one"
   },
   "missed_opportunities": [],
@@ -3189,54 +3420,6 @@
     {
       "event": {
         "country": "US",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas Day",
-        "english_name": "Christmas Day",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('US', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "America/New_York",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "N"
-      },
-      "total_score": 0.5706,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 1.0,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=1.00 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.571 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "US",
         "event_date": "2027-01-01",
         "local_name": "New Year's Day",
         "english_name": "New Year's Day",
@@ -3376,54 +3559,6 @@
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.559 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "IN",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas",
-        "english_name": "Christmas",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IN', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Kolkata",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "N"
-      },
-      "total_score": 0.5494,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.85,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.85 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.549 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -3909,54 +4044,6 @@
     {
       "event": {
         "country": "GB",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas Day",
-        "english_name": "Christmas Day",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('GB', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/London",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "N"
-      },
-      "total_score": 0.5071,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.507 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "GB",
         "event_date": "2026-12-26",
         "local_name": "Boxing Day",
         "english_name": "Boxing Day",
@@ -4053,54 +4140,6 @@
     {
       "event": {
         "country": "DE",
-        "event_date": "2026-12-25",
-        "local_name": "Erster Weihnachtstag",
-        "english_name": "Erster Weihnachtstag",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('DE', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Berlin",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4953,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.495 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "DE",
         "event_date": "2026-12-26",
         "local_name": "Zweiter Weihnachtstag",
         "english_name": "Zweiter Weihnachtstag",
@@ -4122,54 +4161,6 @@
         "submission_deadline": "2026-10-31",
         "production_deadline": "2026-10-29",
         "production_start": "2026-10-15",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.55,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.55 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.495 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "BR",
-        "event_date": "2026-12-25",
-        "local_name": "Natal",
-        "english_name": "Natal",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('BR', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "America/Sao_Paulo",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "S"
-      },
-      "total_score": 0.4953,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
         "status": "late"
       },
       "factors": {
@@ -4485,54 +4476,6 @@
     {
       "event": {
         "country": "FR",
-        "event_date": "2026-12-25",
-        "local_name": "Noël",
-        "english_name": "Noël",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('FR', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Paris",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4882,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.5,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.50 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.488 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "FR",
         "event_date": "2027-01-01",
         "local_name": "Jour de l'an",
         "english_name": "Jour de l'an",
@@ -4576,198 +4519,6 @@
         "portfolio_coverage: not_computed (excluded from total)",
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.488 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "CA",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas Day",
-        "english_name": "Christmas Day",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('CA', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "America/Toronto",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4859,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.4,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.40 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.486 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "AU",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas Day",
-        "english_name": "Christmas Day",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('AU', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Australia/Sydney",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "S"
-      },
-      "total_score": 0.4788,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.479 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "ID",
-        "event_date": "2026-12-25",
-        "local_name": "Hari Raya Natal",
-        "english_name": "Hari Raya Natal",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ID', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Jakarta",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "S"
-      },
-      "total_score": 0.4741,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.4,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.40 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.474 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "MX",
-        "event_date": "2026-12-25",
-        "local_name": "Navidad",
-        "english_name": "Navidad",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('MX', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "America/Mexico_City",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4741,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.4,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.40 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.474 (demand basis: calendar_predicted_demand)"
       ]
     },
     {
@@ -5060,54 +4811,6 @@
     },
     {
       "event": {
-        "country": "NG",
-        "event_date": "2026-12-25",
-        "local_name": "Christmas Day",
-        "english_name": "Christmas Day",
-        "category": "religious_cultural",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NG', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Africa/Lagos",
-        "cultural_context": "Winter holiday; gift-giving, family gathering, festive decor.",
-        "commercial_relevance": "High historical commercial relevance for stock photo/vector demand (gifting, retail, food, family themes).",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4718,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.3,
-        "demand_evidence": 0.8,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.2,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.30 weight=0.12",
-        "demand_evidence: value=0.80 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.20 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.472 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
         "country": "AU",
         "event_date": "2026-12-26",
         "local_name": "Boxing Day",
@@ -5130,150 +4833,6 @@
         "submission_deadline": "2026-10-31",
         "production_deadline": "2026-10-29",
         "production_start": "2026-10-15",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "KR",
-        "event_date": "2026-12-25",
-        "local_name": "기독탄신일",
-        "english_name": "기독탄신일",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('KR', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Asia/Seoul",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4671,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "ES",
-        "event_date": "2026-12-25",
-        "local_name": "Natividad del Señor",
-        "english_name": "Natividad del Señor",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ES', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Madrid",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4671,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
-        "status": "late"
-      },
-      "factors": {
-        "market_size": 0.35,
-        "demand_evidence": 0.6,
-        "seasonal_urgency": 0.0,
-        "competition_gap": 0.5,
-        "buyer_intent": 0.7,
-        "cultural_accuracy_risk": 0.7,
-        "portfolio_coverage": "not_computed",
-        "historical_download_performance": "unavailable"
-      },
-      "explanation": [
-        "market_size: value=0.35 weight=0.12",
-        "demand_evidence: value=0.60 weight=0.25",
-        "seasonal_urgency: value=0.00 weight=0.15",
-        "competition_gap: value=0.50 weight=0.13",
-        "buyer_intent: value=0.70 weight=0.12",
-        "cultural_accuracy_risk: value=0.70 weight=0.08",
-        "portfolio_coverage: not_computed (excluded from total)",
-        "historical_download_performance: unavailable (excluded from total)",
-        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
-      ]
-    },
-    {
-      "event": {
-        "country": "IT",
-        "event_date": "2026-12-25",
-        "local_name": "Natale",
-        "english_name": "Natale",
-        "category": "national_holiday",
-        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IT', 2026)",
-        "verified_at": "",
-        "region": "",
-        "timezone": "Europe/Rome",
-        "cultural_context": "",
-        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
-        "hemisphere": "N"
-      },
-      "total_score": 0.4671,
-      "demand_basis": "calendar_predicted_demand",
-      "competition_basis": "no_supply_data_available",
-      "schedule": {
-        "event_date": "2026-12-25",
-        "buyer_ready_date": "2026-12-04",
-        "submission_deadline": "2026-10-30",
-        "production_deadline": "2026-10-28",
-        "production_start": "2026-10-14",
         "status": "late"
       },
       "factors": {
@@ -5585,9 +5144,681 @@
         "historical_download_performance: unavailable (excluded from total)",
         "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
       ]
+    },
+    {
+      "event": {
+        "country": "KR",
+        "event_date": "2027-02-06",
+        "local_name": "설날 전날",
+        "english_name": "설날 전날",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('KR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Seoul",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-06",
+        "buyer_ready_date": "2027-01-16",
+        "submission_deadline": "2026-12-12",
+        "production_deadline": "2026-12-10",
+        "production_start": "2026-11-26",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "KR",
+        "event_date": "2027-02-08",
+        "local_name": "설날 다음날",
+        "english_name": "설날 다음날",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('KR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Seoul",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-08",
+        "buyer_ready_date": "2027-01-18",
+        "submission_deadline": "2026-12-14",
+        "production_deadline": "2026-12-12",
+        "production_start": "2026-11-28",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "KR",
+        "event_date": "2027-02-09",
+        "local_name": "설날 대체 휴일",
+        "english_name": "설날 대체 휴일",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('KR', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Seoul",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-02-09",
+        "buyer_ready_date": "2027-01-19",
+        "submission_deadline": "2026-12-15",
+        "production_deadline": "2026-12-13",
+        "production_start": "2026-11-29",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "ES",
+        "event_date": "2027-01-01",
+        "local_name": "Año Nuevo",
+        "english_name": "Año Nuevo",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ES', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Europe/Madrid",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "ES",
+        "event_date": "2027-01-06",
+        "local_name": "Epifanía del Señor",
+        "english_name": "Epifanía del Señor",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('ES', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Europe/Madrid",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-06",
+        "buyer_ready_date": "2026-12-16",
+        "submission_deadline": "2026-11-11",
+        "production_deadline": "2026-11-09",
+        "production_start": "2026-10-26",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "IT",
+        "event_date": "2027-01-01",
+        "local_name": "Capodanno",
+        "english_name": "Capodanno",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IT', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Europe/Rome",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "IT",
+        "event_date": "2027-01-06",
+        "local_name": "Epifania",
+        "english_name": "Epifania",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('IT', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Europe/Rome",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.4671,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-06",
+        "buyer_ready_date": "2026-12-16",
+        "submission_deadline": "2026-11-11",
+        "production_deadline": "2026-11-09",
+        "production_start": "2026-10-26",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.35,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.35 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.467 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "NG",
+        "event_date": "2026-12-26",
+        "local_name": "Boxing Day",
+        "english_name": "Boxing Day",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NG', 2026)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Lagos",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2026-12-26",
+        "buyer_ready_date": "2026-12-05",
+        "submission_deadline": "2026-10-31",
+        "production_deadline": "2026-10-29",
+        "production_start": "2026-10-15",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "NG",
+        "event_date": "2026-12-28",
+        "local_name": "Boxing Day (observed)",
+        "english_name": "Boxing Day (observed)",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NG', 2026)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Lagos",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2026-12-28",
+        "buyer_ready_date": "2026-12-07",
+        "submission_deadline": "2026-11-02",
+        "production_deadline": "2026-10-31",
+        "production_start": "2026-10-17",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "TH",
+        "event_date": "2026-12-31",
+        "local_name": "วันสิ้นปี",
+        "english_name": "วันสิ้นปี",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('TH', 2026)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Bangkok",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2026-12-31",
+        "buyer_ready_date": "2026-12-10",
+        "submission_deadline": "2026-11-05",
+        "production_deadline": "2026-11-03",
+        "production_start": "2026-10-20",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "NG",
+        "event_date": "2027-01-01",
+        "local_name": "New Year's Day",
+        "english_name": "New Year's Day",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('NG', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Lagos",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "EG",
+        "event_date": "2027-01-07",
+        "local_name": "عيد الميلاد المجيد",
+        "english_name": "عيد الميلاد المجيد",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('EG', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Cairo",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-07",
+        "buyer_ready_date": "2026-12-17",
+        "submission_deadline": "2026-11-12",
+        "production_deadline": "2026-11-10",
+        "production_start": "2026-10-27",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "EG",
+        "event_date": "2027-01-28",
+        "local_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
+        "english_name": "ثورة ٢٥ يناير وعيد الشرطة (يوم تعويضي)",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('EG', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Africa/Cairo",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-28",
+        "buyer_ready_date": "2027-01-07",
+        "submission_deadline": "2026-12-03",
+        "production_deadline": "2026-12-01",
+        "production_start": "2026-11-17",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
+    },
+    {
+      "event": {
+        "country": "TH",
+        "event_date": "2027-01-01",
+        "local_name": "วันขึ้นปีใหม่",
+        "english_name": "วันขึ้นปีใหม่",
+        "category": "national_holiday",
+        "source": "holidays library (python \"holidays\" package 0.111) country_holidays('TH', 2027)",
+        "verified_at": "",
+        "region": "",
+        "timezone": "Asia/Bangkok",
+        "cultural_context": "",
+        "commercial_relevance": "Commercial relevance not pre-rated; scored per-event by the opportunity engine.",
+        "hemisphere": "N"
+      },
+      "total_score": 0.46,
+      "demand_basis": "calendar_predicted_demand",
+      "competition_basis": "no_supply_data_available",
+      "schedule": {
+        "event_date": "2027-01-01",
+        "buyer_ready_date": "2026-12-11",
+        "submission_deadline": "2026-11-06",
+        "production_deadline": "2026-11-04",
+        "production_start": "2026-10-21",
+        "status": "late"
+      },
+      "factors": {
+        "market_size": 0.3,
+        "demand_evidence": 0.6,
+        "seasonal_urgency": 0.0,
+        "competition_gap": 0.5,
+        "buyer_intent": 0.7,
+        "cultural_accuracy_risk": 0.7,
+        "portfolio_coverage": "not_computed",
+        "historical_download_performance": "unavailable"
+      },
+      "explanation": [
+        "market_size: value=0.30 weight=0.12",
+        "demand_evidence: value=0.60 weight=0.25",
+        "seasonal_urgency: value=0.00 weight=0.15",
+        "competition_gap: value=0.50 weight=0.13",
+        "buyer_intent: value=0.70 weight=0.12",
+        "cultural_accuracy_risk: value=0.70 weight=0.08",
+        "portfolio_coverage: not_computed (excluded from total)",
+        "historical_download_performance: unavailable (excluded from total)",
+        "TOTAL = 0.460 (demand basis: calendar_predicted_demand)"
+      ]
     }
   ],
-  "late_opportunities_total": 84,
+  "late_opportunities_total": 67,
   "creative_briefs": [
     {
       "event_country": "IN",

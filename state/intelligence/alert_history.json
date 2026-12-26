@@ -274,7 +274,8 @@
     },
     "AR:2027-03-26:viernes santo": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -282,6 +283,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -572,7 +580,8 @@
     },
     "AU:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -580,6 +589,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -615,8 +631,18 @@
       "production_status": "unknown"
     },
     "AU:2027-04-25:anzac day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "AU",
         "english_name": "ANZAC Day",
@@ -635,6 +661,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "AU:2027-12-26:boxing day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AU",
+        "english_name": "Boxing Day",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -708,7 +746,8 @@
     },
     "BR:2027-03-26:sexta-feira santa": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -716,6 +755,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -904,7 +950,8 @@
     },
     "CA:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -912,6 +959,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -1568,7 +1622,8 @@
     },
     "DE:2027-03-26:karfreitag": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -1576,6 +1631,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -1667,6 +1729,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "DE:2027-12-26:zweiter weihnachtstag": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "DE",
+        "english_name": "Zweiter Weihnachtstag",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -2090,7 +2164,8 @@
     },
     "ES:2027-03-26:viernes santo": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2098,6 +2173,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -2518,7 +2600,8 @@
     },
     "GB:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2526,6 +2609,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -2574,32 +2664,16 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "GLOBAL:2026-11-25:international day for the elimination of violence against women": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
+    "GB:2027-12-26:boxing day": {
+      "alerted_thresholds": [],
+      "alerts": [],
       "event": {
-        "country": "GLOBAL",
-        "english_name": "International Day for the Elimination of Violence against Women",
-        "event_date": "2026-11-25"
+        "country": "GB",
+        "english_name": "Boxing Day",
+        "event_date": "2027-12-26"
       },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
+      "first_seen": "2026-12-26",
+      "missed_reported_on": null,
       "production_status": "unknown"
     },
     "GLOBAL:2026-12-03:international day of persons with disabilities": {
@@ -3592,7 +3666,8 @@
     },
     "ID:2027-03-26:wafat yesus kristus": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -3600,6 +3675,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -3751,6 +3833,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ID:2027-12-26:isra mikraj nabi muhammad": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ID",
+        "english_name": "Isra Mikraj Nabi Muhammad",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -4153,8 +4247,18 @@
       "production_status": "unknown"
     },
     "IL:2027-04-25:חול המועד פסח": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IL",
         "english_name": "חול המועד פסח",
@@ -4416,6 +4520,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IL:2027-12-26:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2026-12-25:christmas": {
       "alerted_thresholds": [
         120,
@@ -4618,7 +4734,8 @@
     },
     "IN:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -4626,6 +4743,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -5486,6 +5610,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IR:2027-12-26:مبعث رسول اکرم (ص) (تخمینی)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IR",
+        "english_name": "مبعث رسول اکرم (ص) (تخمینی)",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IT:2026-12-08:immacolata concezione": {
       "alerted_thresholds": [
         120,
@@ -5707,8 +5843,18 @@
       "production_status": "unknown"
     },
     "IT:2027-04-25:anniversario della liberazione": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IT",
         "english_name": "Anniversario della Liberazione",
@@ -5811,6 +5957,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IT:2027-12-26:santo stefano": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IT",
+        "english_name": "Santo Stefano",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -6986,7 +7144,8 @@
     },
     "NG:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -6994,6 +7153,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7157,6 +7323,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NG:2027-12-26:boxing day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NG",
+        "english_name": "Boxing Day",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -7448,7 +7626,8 @@
     },
     "NZ:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7456,6 +7635,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7491,8 +7677,18 @@
       "production_status": "unknown"
     },
     "NZ:2027-04-25:anzac day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "NZ",
         "english_name": "Anzac Day",
@@ -7559,6 +7755,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NZ:2027-12-26:boxing day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NZ",
+        "english_name": "Boxing Day",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -9254,7 +9462,8 @@
     },
     "ZA:2027-03-26:good friday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -9262,6 +9471,13 @@
           "date": "2026-11-26",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-26",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -9379,9 +9595,21 @@
       "first_seen": "2026-12-25",
       "missed_reported_on": null,
       "production_status": "unknown"
+    },
+    "ZA:2027-12-26:day of goodwill": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ZA",
+        "english_name": "Day of Goodwill",
+        "event_date": "2027-12-26"
+      },
+      "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-25",
-  "previous_scan_date": "2026-12-24",
+  "last_successful_scan_date": "2026-12-26",
+  "previous_scan_date": "2026-12-25",
   "schema_version": 1
 }
