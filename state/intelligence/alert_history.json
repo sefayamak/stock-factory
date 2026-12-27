@@ -550,7 +550,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -566,6 +567,13 @@
           "date": "2026-11-27",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-27",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -1011,6 +1019,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CA:2027-12-27:christmas day (observed)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CA",
+        "english_name": "Christmas Day (observed)",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -2676,6 +2696,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "GB:2027-12-27:christmas day (observed)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GB",
+        "english_name": "Christmas Day (observed)",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "GLOBAL:2026-12-03:international day of persons with disabilities": {
       "alerted_thresholds": [
         120,
@@ -4269,8 +4301,18 @@
       "production_status": "unknown"
     },
     "IL:2027-04-26:חול המועד פסח": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-27",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IL",
         "english_name": "חול המועד פסח",
@@ -4532,6 +4574,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IL:2027-12-27:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2026-12-25:christmas": {
       "alerted_thresholds": [
         120,
@@ -4570,7 +4624,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -4586,6 +4641,13 @@
           "date": "2026-11-27",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-27",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -6768,6 +6830,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "KR:2027-12-27:기독탄신일 대체 휴일": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "KR",
+        "english_name": "기독탄신일 대체 휴일",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "MX:2026-12-25:navidad": {
       "alerted_thresholds": [
         120,
@@ -7338,6 +7412,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "NG:2027-12-27:christmas day (observed)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NG",
+        "english_name": "Christmas Day (observed)",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "NZ:2026-12-25:christmas day": {
       "alerted_thresholds": [
         120,
@@ -7699,8 +7785,18 @@
       "production_status": "unknown"
     },
     "NZ:2027-04-26:anzac day (observed)": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-27",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "NZ",
         "english_name": "Anzac Day (observed)",
@@ -7767,6 +7863,18 @@
         "event_date": "2027-12-26"
       },
       "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NZ:2027-12-27:christmas day (observed)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NZ",
+        "english_name": "Christmas Day (observed)",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -8878,34 +8986,6 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
-    "US:2026-11-26:thanksgiving day": {
-      "alerted_thresholds": [
-        120,
-        90,
-        60,
-        30
-      ],
-      "alerts": [
-        {
-          "catch_up": true,
-          "date": "2026-11-04",
-          "thresholds": [
-            120,
-            90,
-            60,
-            30
-          ]
-        }
-      ],
-      "event": {
-        "country": "US",
-        "english_name": "Thanksgiving Day",
-        "event_date": "2026-11-26"
-      },
-      "first_seen": "2026-11-04",
-      "missed_reported_on": "2026-11-04",
-      "production_status": "unknown"
-    },
     "US:2026-11-27:black friday": {
       "alerted_thresholds": [
         120,
@@ -9607,9 +9687,21 @@
       "first_seen": "2026-12-26",
       "missed_reported_on": null,
       "production_status": "unknown"
+    },
+    "ZA:2027-12-27:day of goodwill (observed)": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ZA",
+        "english_name": "Day of Goodwill (observed)",
+        "event_date": "2027-12-27"
+      },
+      "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-26",
-  "previous_scan_date": "2026-12-25",
+  "last_successful_scan_date": "2026-12-27",
+  "previous_scan_date": "2026-12-26",
   "schema_version": 1
 }
