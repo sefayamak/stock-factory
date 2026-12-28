@@ -13,7 +13,13 @@ def convert_jpeg(raw: bytes) -> bytes:
         im = ImageOps.exif_transpose(src).convert('RGB')
         output = BytesIO()
         icc = src.info.get('icc_profile', b'')
-        im.save(output, 'JPEG', quality=config.JPEG_QUALITY, subsampling=0, optimize=True, icc_profile=icc)
+        try:
+            im.save(output, 'JPEG', quality=config.JPEG_QUALITY, subsampling=0, optimize=True, icc_profile=icc)
+        except OSError:
+            # Pillow can exhaust its optimized-encoder buffer on dense RGB images.
+            # Retry once without optimized Huffman coding; keep quality unchanged.
+            output = BytesIO()
+            im.save(output, 'JPEG', quality=config.JPEG_QUALITY, subsampling=0, optimize=False, icc_profile=icc)
         return output.getvalue()
 
 
