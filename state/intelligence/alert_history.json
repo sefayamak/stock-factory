@@ -618,7 +618,8 @@
     },
     "AU:2027-03-29:easter monday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -626,6 +627,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -1672,7 +1680,8 @@
     },
     "DE:2027-03-29:ostermontag": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -1680,6 +1689,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -1808,7 +1824,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -1824,6 +1841,13 @@
           "date": "2026-11-29",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -2354,7 +2378,8 @@
     },
     "FR:2027-03-29:lundi de pâques": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -2362,6 +2387,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -4365,8 +4397,18 @@
       "production_status": "unknown"
     },
     "IL:2027-04-28:שביעי של פסח": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IL",
         "english_name": "שביעי של פסח",
@@ -4625,6 +4667,18 @@
         "event_date": "2027-12-28"
       },
       "first_seen": "2026-12-28",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IL:2027-12-29:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2027-12-29"
+      },
+      "first_seen": "2026-12-29",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -5934,7 +5988,8 @@
     },
     "IT:2027-03-29:lunedì dell'angelo": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5942,6 +5997,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7298,7 +7360,8 @@
     },
     "NG:2027-03-29:easter monday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7306,6 +7369,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7804,7 +7874,8 @@
     },
     "NZ:2027-03-29:easter monday": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -7812,6 +7883,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -9618,7 +9696,8 @@
     },
     "ZA:2027-03-29:family day": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -9626,6 +9705,13 @@
           "date": "2026-11-29",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2026-12-29",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -9757,7 +9843,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-28",
-  "previous_scan_date": "2026-12-27",
+  "last_successful_scan_date": "2026-12-29",
+  "previous_scan_date": "2026-12-28",
   "schema_version": 1
 }
