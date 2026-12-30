@@ -1921,8 +1921,18 @@
       "production_status": "unknown"
     },
     "EG:2027-04-29:عيد تحرير سيناء (يوم تعويضي)": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-30",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "EG",
         "english_name": "عيد تحرير سيناء (يوم تعويضي)",
@@ -4682,6 +4692,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "IL:2027-12-30:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2027-12-30"
+      },
+      "first_seen": "2026-12-30",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "IN:2026-12-25:christmas": {
       "alerted_thresholds": [
         120,
@@ -6357,8 +6379,18 @@
       "production_status": "unknown"
     },
     "JP:2027-04-29:昭和の日": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2026-12-30",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "JP",
         "english_name": "昭和の日",
@@ -9843,7 +9875,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-29",
-  "previous_scan_date": "2026-12-28",
+  "last_successful_scan_date": "2026-12-30",
+  "previous_scan_date": "2026-12-29",
   "schema_version": 1
 }
