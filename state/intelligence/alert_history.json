@@ -325,8 +325,18 @@
       "production_status": "unknown"
     },
     "AR:2027-05-01:día del trabajo": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "AR",
         "english_name": "Día del Trabajo",
@@ -441,6 +451,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "AR:2028-01-01:año nuevo": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AR",
+        "english_name": "Año Nuevo",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -692,6 +714,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "AU:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "AU",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "BR:2026-12-25:natal": {
       "alerted_thresholds": [
         120,
@@ -813,8 +847,18 @@
       "production_status": "unknown"
     },
     "BR:2027-05-01:dia do trabalhador": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "BR",
         "english_name": "Dia do Trabalhador",
@@ -893,6 +937,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "BR:2028-01-01:confraternização universal": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "BR",
+        "english_name": "Confraternização Universal",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1039,6 +1095,18 @@
         "event_date": "2027-12-27"
       },
       "first_seen": "2026-12-27",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CA:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CA",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1379,8 +1447,18 @@
       "production_status": "unknown"
     },
     "CN:2027-05-01:劳动节": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "CN",
         "english_name": "劳动节",
@@ -1543,6 +1621,18 @@
         "event_date": "2027-10-07"
       },
       "first_seen": "2026-12-16",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "CN:2028-01-01:元旦": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "CN",
+        "english_name": "元旦",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1709,8 +1799,18 @@
       "production_status": "unknown"
     },
     "DE:2027-05-01:erster mai": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "DE",
         "english_name": "Erster Mai",
@@ -1777,6 +1877,18 @@
         "event_date": "2027-12-26"
       },
       "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "DE:2028-01-01:neujahr": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "DE",
+        "english_name": "Neujahr",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -1943,8 +2055,18 @@
       "production_status": "unknown"
     },
     "EG:2027-05-01:عيد العمال": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "EG",
         "english_name": "عيد العمال",
@@ -2247,8 +2369,18 @@
       "production_status": "unknown"
     },
     "ES:2027-05-01:fiesta del trabajo": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "ES",
         "english_name": "Fiesta del Trabajo",
@@ -2315,6 +2447,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ES:2028-01-01:año nuevo": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ES",
+        "english_name": "Año Nuevo",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -2417,8 +2561,18 @@
       "production_status": "unknown"
     },
     "FR:2027-05-01:fête du travail": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "FR",
         "english_name": "Fête du Travail",
@@ -2521,6 +2675,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "FR:2028-01-01:jour de l'an": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "FR",
+        "english_name": "Jour de l'an",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -2759,6 +2925,18 @@
         "event_date": "2027-12-28"
       },
       "first_seen": "2026-12-28",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "GB:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "GB",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -3195,8 +3373,18 @@
       "production_status": "unknown"
     },
     "GLOBAL:2027-05-01:international workers' day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "GLOBAL",
         "english_name": "International Workers' Day",
@@ -3811,8 +3999,18 @@
       "production_status": "unknown"
     },
     "ID:2027-05-01:hari buruh internasional": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "ID",
         "english_name": "Hari Buruh Internasional",
@@ -3939,6 +4137,18 @@
         "event_date": "2027-12-26"
       },
       "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "ID:2028-01-01:tahun baru masehi": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ID",
+        "english_name": "Tahun Baru Masehi",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -4713,6 +4923,18 @@
         "event_date": "2027-12-31"
       },
       "first_seen": "2026-12-31",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IL:2028-01-01:חנוכה": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IL",
+        "english_name": "חנוכה",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -5590,7 +5812,8 @@
     },
     "IR:2027-04-01:روز جمهوری اسلامی": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5598,6 +5821,13 @@
           "date": "2026-12-02",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -6081,8 +6311,18 @@
       "production_status": "unknown"
     },
     "IT:2027-05-01:festa del lavoro": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "IT",
         "english_name": "Festa del Lavoro",
@@ -6185,6 +6425,18 @@
         "event_date": "2027-12-26"
       },
       "first_seen": "2026-12-26",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "IT:2028-01-01:capodanno": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "IT",
+        "english_name": "Capodanno",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -6540,6 +6792,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "JP:2028-01-01:元日": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "JP",
+        "english_name": "元日",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "KR:2026-12-25:기독탄신일": {
       "alerted_thresholds": [
         120,
@@ -6799,8 +7063,18 @@
       "production_status": "unknown"
     },
     "KR:2027-05-01:노동절": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "KR",
         "english_name": "노동절",
@@ -7014,6 +7288,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "KR:2028-01-01:신정연휴": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "KR",
+        "english_name": "신정연휴",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "MX:2026-12-25:navidad": {
       "alerted_thresholds": [
         120,
@@ -7145,8 +7431,18 @@
       "production_status": "unknown"
     },
     "MX:2027-05-01:día del trabajo": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "MX",
         "english_name": "Día del Trabajo",
@@ -7189,6 +7485,18 @@
         "event_date": "2027-12-25"
       },
       "first_seen": "2026-12-25",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "MX:2028-01-01:año nuevo": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "MX",
+        "english_name": "Año Nuevo",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -7449,8 +7757,18 @@
       "production_status": "unknown"
     },
     "NG:2027-05-01:workers' day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "NG",
         "english_name": "Workers' Day",
@@ -7613,6 +7931,18 @@
         "event_date": "2027-12-28"
       },
       "first_seen": "2026-12-28",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NG:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NG",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -8087,6 +8417,18 @@
         "event_date": "2027-12-28"
       },
       "first_seen": "2026-12-28",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NZ:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NZ",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -8753,8 +9095,18 @@
       "production_status": "unknown"
     },
     "TH:2027-05-01:วันแรงงานแห่งชาติ": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TH",
         "english_name": "วันแรงงานแห่งชาติ",
@@ -8968,6 +9320,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "TH:2028-01-01:วันขึ้นปีใหม่": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TH",
+        "english_name": "วันขึ้นปีใหม่",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "TR:2027-01-01:yılbaşı": {
       "alerted_thresholds": [
         120,
@@ -9115,8 +9479,18 @@
       "production_status": "unknown"
     },
     "TR:2027-05-01:emek ve dayanışma günü": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "TR",
         "english_name": "Emek ve Dayanışma Günü",
@@ -9207,6 +9581,18 @@
         "event_date": "2027-10-29"
       },
       "first_seen": "2026-11-04",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "TR:2028-01-01:yılbaşı": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "TR",
+        "english_name": "Yılbaşı",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -9524,6 +9910,18 @@
       "missed_reported_on": null,
       "production_status": "unknown"
     },
+    "US:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "US",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
     "ZA:2026-12-16:day of reconciliation": {
       "alerted_thresholds": [
         120,
@@ -9803,8 +10201,18 @@
       "production_status": "unknown"
     },
     "ZA:2027-05-01:workers' day": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-01",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "ZA",
         "english_name": "Workers' Day",
@@ -9897,9 +10305,21 @@
       "first_seen": "2026-12-27",
       "missed_reported_on": null,
       "production_status": "unknown"
+    },
+    "ZA:2028-01-01:new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "ZA",
+        "english_name": "New Year's Day",
+        "event_date": "2028-01-01"
+      },
+      "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2026-12-31",
-  "previous_scan_date": "2026-12-30",
+  "last_successful_scan_date": "2027-01-01",
+  "previous_scan_date": "2026-12-31",
   "schema_version": 1
 }
