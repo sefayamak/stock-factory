@@ -304,7 +304,8 @@
     },
     "AR:2027-04-02:día del veterano y de los caidos en la guerra de malvinas": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -312,6 +313,13 @@
           "date": "2026-12-03",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2027-01-02",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -1469,8 +1477,18 @@
       "production_status": "unknown"
     },
     "CN:2027-05-02:劳动节": {
-      "alerted_thresholds": [],
-      "alerts": [],
+      "alerted_thresholds": [
+        120
+      ],
+      "alerts": [
+        {
+          "catch_up": false,
+          "date": "2027-01-02",
+          "thresholds": [
+            120
+          ]
+        }
+      ],
       "event": {
         "country": "CN",
         "english_name": "劳动节",
@@ -5842,7 +5860,8 @@
     },
     "IR:2027-04-02:روز طبیعت": {
       "alerted_thresholds": [
-        120
+        120,
+        90
       ],
       "alerts": [
         {
@@ -5850,6 +5869,13 @@
           "date": "2026-12-03",
           "thresholds": [
             120
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2027-01-02",
+          "thresholds": [
+            90
           ]
         }
       ],
@@ -7372,7 +7398,8 @@
       "alerted_thresholds": [
         120,
         90,
-        60
+        60,
+        30
       ],
       "alerts": [
         {
@@ -7388,6 +7415,13 @@
           "date": "2026-12-03",
           "thresholds": [
             60
+          ]
+        },
+        {
+          "catch_up": false,
+          "date": "2027-01-02",
+          "thresholds": [
+            30
           ]
         }
       ],
@@ -8429,6 +8463,18 @@
         "event_date": "2028-01-01"
       },
       "first_seen": "2027-01-01",
+      "missed_reported_on": null,
+      "production_status": "unknown"
+    },
+    "NZ:2028-01-02:day after new year's day": {
+      "alerted_thresholds": [],
+      "alerts": [],
+      "event": {
+        "country": "NZ",
+        "english_name": "Day after New Year's Day",
+        "event_date": "2028-01-02"
+      },
+      "first_seen": "2027-01-02",
       "missed_reported_on": null,
       "production_status": "unknown"
     },
@@ -10319,7 +10365,7 @@
       "production_status": "unknown"
     }
   },
-  "last_successful_scan_date": "2027-01-01",
-  "previous_scan_date": "2026-12-31",
+  "last_successful_scan_date": "2027-01-02",
+  "previous_scan_date": "2027-01-01",
   "schema_version": 1
 }
